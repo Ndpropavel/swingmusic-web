@@ -1,0 +1,1144 @@
+{
+  "Accounts": {
+    "Admin": "관리자",
+    "AdminDesc": "모든 작업을 수행할 수 있어요",
+    "AllUsers": "모든 사용자",
+    "EnableGuestAccess": "게스트 접근 허용",
+    "EnableGuestAccessDesc": "계정 없이 사이트에 접근할 수 있도록 허용해요",
+    "NewUser": "새 사용자",
+    "NoSelfDelete": "죄송해요! 자기 자신은 삭제할 수 없어요",
+    "ShowUsersOnLogin": "로그인 시 사용자 표시",
+    "ShowUsersOnLoginDesc": "로그인할 때 서버의 사용자 목록을 표시해요"
+  },
+  "AlbumView": {
+    "AlbumBy": "",
+    "DiskNumber": "디스크 {num}",
+    "GenreBanner": {
+      "GenreDoesNotExist": "장르 없음",
+      "GenreExists": "장르"
+    },
+    "PlayDisc": "디스크 재생",
+    "TrackCount": "트랙"
+  },
+  "ArtistCard": {
+    "TrackCount": "트랙 {count}개"
+  },
+  "ArtistView": {
+    "LoadMore": "더 보기",
+    "NoTracks": "트랙 없음",
+    "RepeatOptions": {
+      "All": "전체 반복",
+      "None": "반복 안 함",
+      "One": "한 곡 반복"
+    },
+    "Title": "아티스트"
+  },
+  "AuthLogin": {
+    "Back": "뒤로",
+    "BackToSelection": "선택 화면으로 돌아가기",
+    "ContinueAsGuest": "또는 게스트로 계속하기",
+    "EnterPassword": "비밀번호 입력",
+    "EnterUsername": "사용자 이름 입력",
+    "WelcomeBack": "다시 오신 것을 환영해요"
+  },
+  "BottomBar": {
+    "Favorite": "즐겨찾기",
+    "GoToNowPlaying": "현재 재생으로 이동",
+    "PlaceholderArtist": "Swing Music에 오신 것을 환영합니다",
+    "PlaceholderTitle": "반가워요",
+    "RepeatOptions": {
+      "All": "전체 반복",
+      "None": "반복 안 함",
+      "One": "한 곡 반복"
+    },
+    "Shuffle": "셔플",
+    "VolumeLabel": "볼륨 {percent}퍼센트"
+  },
+  "Bubbles": {
+    "DropHere": "여기에 트랙을 내려놓으세요"
+  },
+  "CardList": {
+    "SortBy": "정렬 기준",
+    "SortByOptions": {
+      "AlbumArtists": "아티스트",
+      "CreatedDate": "추가된 날짜",
+      "Date": "발매 연도",
+      "Duration": "재생 시간",
+      "LastPlayed": "마지막 재생",
+      "Name": "이름",
+      "NoOfAlbums": "앨범 수",
+      "PlayCount": "재생 수",
+      "PlayDuration": "재생 시간",
+      "Title": "제목",
+      "TrackCount": "트랙 수"
+    }
+  },
+  "ChartItem": {
+    "ArtistPlays": "트랙 재생 {count}회"
+  },
+  "ChartItemGroup": {
+    "FetchingData": "데이터를 불러오는 중...",
+    "NoDataFound": "이 기간의 {per} 데이터가 없어요"
+  },
+  "Charts": {
+    "ChartsDescription": "가장 많이 들은 아티스트, 앨범, 트랙",
+    "ChartsTitle": "차트"
+  },
+  "Common": {
+    "Activate": "활성화",
+    "Album": "앨범",
+    "AlbumArtist": "앨범 아티스트",
+    "All": "전체",
+    "AppTitle": "Swing Music",
+    "Appearance": "외관",
+    "Appearances": "참여 작품",
+    "Artist": "아티스트",
+    "Ascending": "오름차순",
+    "Autodetect": "자동 감지",
+    "Backup": "백업",
+    "Bitrate": "비트레이트",
+    "BuiltBy": "@cwilvx 제작 ↗",
+    "Change": "변경",
+    "Compilations": "컴필레이션",
+    "Configure": "구성",
+    "ConfirmPass": "비밀번호 확인",
+    "Connect": "연결",
+    "Continue": "계속",
+    "Create": "만들기",
+    "CreateAccount": "계정 만들기",
+    "DateAdded": "추가된 날짜",
+    "Default": "기본",
+    "Delete": "삭제",
+    "Descending": "내림차순",
+    "Details": "세부 정보",
+    "Disc": "디스크",
+    "Discography": "{artist} 디스코그래피",
+    "Disconnect": "연결 해제",
+    "Duration": "재생 시간",
+    "FileName": "파일 이름",
+    "Finish": "완료",
+    "Folders": "폴더",
+    "FullScan": "전체 스캔",
+    "HiSpace": "안녕하세요 ",
+    "Image": "이미지",
+    "LastPlayed": "마지막 재생",
+    "Library": "라이브러리",
+    "LogIn": "로그인",
+    "LogOut": "로그아웃",
+    "Lyrics": "가사",
+    "Modify": "수정",
+    "New": "신규",
+    "NoResults": "결과 없음",
+    "NoSearchResults": "검색 결과를 찾을 수 없어요.",
+    "NoTrackResults": "트랙 결과 없음",
+    "NoTracks": "트랙 없음",
+    "NotificationError": "오류가 발생했어요!",
+    "NotificationErrorWithArg": "실패: {error}",
+    "NotificationFunnyError": "이상한 일이 일어났어요!",
+    "NowPlaying": "현재 재생",
+    "Other": "기타",
+    "Password": "비밀번호",
+    "Periods": {
+      "AllTime": "전체 기간",
+      "Month": "개월",
+      "MonthShort": "개월",
+      "OnceShort": "1회",
+      "Week": "주",
+      "Year": "년",
+      "YearShort": "년"
+    },
+    "Pinned": "고정됨",
+    "Play": "재생",
+    "PlayCount": "재생 수",
+    "PlayDuration": "재생 시간",
+    "Playlist": "재생 목록",
+    "Playlists": "재생 목록",
+    "Plugins": "플러그인",
+    "Recents": "최근",
+    "ReleaseDate": "발매일",
+    "Saving": "저장 중",
+    "Search": "검색",
+    "SearchResults": "검색 결과",
+    "SeeAll": "모두 보기",
+    "Settings": "설정",
+    "SimilarArtists": "유사한 아티스트",
+    "Singles": "EP 및 싱글",
+    "SwingMusic": "Swing Music",
+    "Title": "제목",
+    "TopResult": "최고 결과",
+    "Track": "트랙",
+    "TrackCount": "트랙 {count}개",
+    "Unknown": "알 수 없음",
+    "Update": "업데이트",
+    "Username": "사용자 이름",
+    "added": "추가됨",
+    "album": "앨범",
+    "artist": "아티스트",
+    "experimental": "실험적",
+    "mix": "믹스",
+    "beta": "beta",
+    "new": "신규",
+    "premium": "프리미엄 필요",
+    "removed": "제거됨",
+    "selected": "선택됨",
+    "top": "상위",
+    "track": "트랙",
+    "update": "업데이트",
+    "upload": "업로드"
+  },
+  "ConfirmModal": {
+    "Cancel": "취소",
+    "Delete": "삭제"
+  },
+  "Content": {
+    "SettingsDesc": "설정과 환경설정을 맞춤 구성하세요"
+  },
+  "CollectionView": {
+    "Kicker": "컬렉션",
+    "Edit": "편집",
+    "AlbumCount": "앨범 {n}개",
+    "ArtistCount": "아티스트 {n}명"
+  },
+  "CrudPage": {
+    "UseGrid": "항목 그리드 사용",
+    "CollectionName": "컬렉션 이름",
+    "CollectionTitle": " 컬렉션",
+    "Create": "만들기",
+    "CreateNotification": "새 컬렉션이 생성되었어요",
+    "DeleteButton": "네, 삭제할게요",
+    "DeleteDescription": "이 컬렉션을 정말 삭제할까요?",
+    "DeleteNotification": "컬렉션이 삭제되었어요",
+    "DeleteTitle": "삭제",
+    "Description": "설명",
+    "NewTitle": "새로 만들기",
+    "Update": "업데이트",
+    "UpdateNotification": "컬렉션이 업데이트되었어요",
+    "UpdateTitle": "업데이트"
+  },
+  "DropDown": {
+    "SortByUppercase": "{title} {order} 정렬"
+  },
+  "Favorites": {
+    "Album": "앨범"
+  },
+  "FavoritesCard": {
+    "FavoriteTracks": "즐겨찾는 트랙",
+    "PlaylistUpper": "재생 목록"
+  },
+  "FolderView": {
+    "FileCount": "파일"
+  },
+  "HomeView": {
+    "Browse": {
+      "BrowseList": {
+        "Albums": "앨범",
+        "Artists": "아티스트",
+        "FavAlbums": "즐겨찾는 앨범",
+        "FavArtists": "즐겨찾는 아티스트",
+        "FavTracks": "즐겨찾는 트랙",
+        "Favorites": "즐겨찾기",
+        "Folders": "폴더",
+        "Playlists": "재생 목록",
+        "Stats": "통계"
+      },
+      "Title": "라이브러리 탐색"
+    },
+    "Greetings": {
+      "afternoon": "{name}님, 좋은 오후에요",
+      "dawn": "아침형 인간이시군요",
+      "evening": "{name}님, 좋은 저녁이에요",
+      "midnight": "저녁형 인간이시군요",
+      "morning": "{name}님, 좋은 아침이에요"
+    },
+    "Title": "홈",
+    "ViewHistory": "기록 보기",
+    "title": "홈"
+  },
+  "ImageLoader": {
+    "NextPanel": "다음 커버 패널",
+    "PrevPanel": "이전 커버 패널"
+  },
+  "Languages": {
+    "en_US": "English",
+    "it_IT": "Italiano",
+    "ko": "한국어",
+    "zh_CN": "中文（简体）"
+  },
+  "LeftSidebar": {
+    "FileTypeBitrate": "파일 형식 • 비트레이트",
+    "NavItems": {
+      "Favorites": "즐겨찾기",
+      "Folder": "폴더",
+      "Home": "홈",
+      "Playlists": "재생 목록",
+      "Search": "검색",
+      "Settings": "설정",
+      "Classical": "클래식"
+    }
+  },
+  "MasterFlag": {
+    "MasterAudioBitrate": "마스터 오디오 비트레이트 - {bitrate} Kbps"
+  },
+  "Menus": {
+    "Artist": {
+      "PlayNext": "다음에 재생",
+      "ThisIsPlaylist": "{artist} 베스트"
+    },
+    "Common": {
+      "AddToCollection": "컬렉션에 추가",
+      "AddToPlaylist": "재생 목록에 추가",
+      "AddToQueue": "대기열에 추가",
+      "PlayNext": "다음에 재생",
+      "RemoveFromCollection": "항목 제거",
+      "RemoveFromPlaylist": "재생 목록에서 제거",
+      "RemoveFromQueue": "대기열에서 제거"
+    },
+    "PlayList": {
+      "RemoveFromPlaylist": "재생 목록에서 제거"
+    },
+    "Queue": {
+      "AddQueueToPlaylist": "대기열을 재생 목록에 추가",
+      "ArtistName": "{hash} 베스트",
+      "ClearQueue": "대기열 비우기",
+      "FavoritesName": "즐겨찾기",
+      "PlaylistName": "{name} 2.0",
+      "SearchName": "\"{query}\" 검색 결과"
+    },
+    "Track": {
+      "DeleteTrack": "트랙 삭제",
+      "GoToAlbum": "앨범으로 이동",
+      "GoToArtist": "아티스트로 이동",
+      "GoToFolder": "폴더로 이동",
+      "OpenInFiles": "파일에서 열기"
+    },
+    "Utils": {
+      "NewCollection": "새 컬렉션",
+      "NewPlaylist": "새 재생 목록",
+      "SearchOn": "다음에서 검색:"
+    }
+  },
+  "Mixes": {
+    "Radio": "라디오",
+    "RadioName": "{title} 라디오",
+    "SaveMix": "믹스 저장",
+    "SavedMix": "저장된 믹스",
+    "TypeLabel": "{type} 믹스",
+    "Types": {
+      "artist": "아티스트",
+      "track": "트랙"
+    },
+    "track": "트랙"
+  },
+  "Modal": {
+    "DeletePlaylist": "이 재생 목록을 영구적으로 삭제할까요?",
+    "UpdatePlaylist": "재생 목록 업데이트"
+  },
+  "Nav": {
+    "ResetClient": "클라이언트 초기화"
+  },
+  "NavTitles": {
+    "ArtistTracks": "아티스트 트랙",
+    "NowPlaying": "현재 재생",
+    "Settings": "설정"
+  },
+  "NewPlaylist": {
+    "CreateButton": "만들기",
+    "NameNotEmpty": "재생 목록 이름은 비워 둘 수 없어요",
+    "NamePlaceholder": "이름을 입력하세요...",
+    "PlaylistName": "재생 목록 이름",
+    "Title": "새 재생 목록"
+  },
+  "NowPlaying": {
+    "GoToAlbum": "앨범으로 이동",
+    "GoToPlaySource": "재생 소스로 이동",
+    "Queue": "대기열",
+    "UpNext": "다음 곡"
+  },
+  "Onboarding": {
+    "CreateAccountDesc": "이 계정으로 서버를 관리하게 돼요.",
+    "CreateAccountTitle": "계정 만들기",
+    "ErrorPassDoNotMatch": "비밀번호가 일치하지 않아요",
+    "ErrorPassTooShort": "비밀번호는 8자 이상이어야 해요",
+    "FilePicker": {
+      "Help": "(⌘/Ctrl 또는 Shift) + 클릭으로 여러 폴더를 선택할 수 있어요",
+      "Selected": "{sel}개 선택됨",
+      "ThisFolderHelp": ". (이 폴더)"
+    },
+    "Finish": {
+      "ConfirmButton": "아래 버튼을 눌러 라이브러리로 이동하세요.",
+      "Processing": "Swing Music이 음악 폴더를 스캔하고 있어요. 잠시만 기다려 주세요...",
+      "TitleAlmostDone": "거의 다 됐어요!",
+      "TitleDone": "모든 준비가 끝났어요! 🎉"
+    },
+    "RootDirs": {
+      "AddFolders": "폴더 추가",
+      "ErrorSelectRootFolder": "루트 디렉토리를 선택해 주세요",
+      "FolderSelected": "폴더 {n}개 선택됨",
+      "FolderSelectedDesc": "음악을 스캔할 폴더를 선택하세요",
+      "HomeDir": "홈 디렉토리",
+      "HomeDirDesc": "다음 위치의 모든 폴더 스캔: ",
+      "SpecificFolder": "특정 디렉토리",
+      "Title": "음악 폴더 구성",
+      "TitleDesc": "Swing Music이 어디에서 음악을 찾을까요?"
+    },
+    "Welcome": {
+      "GetStarted": "시작하기",
+      "Tagline": "아래 버튼을 눌러 계정을 만들어 보세요",
+      "Title": "환영합니다,"
+    }
+  },
+  "Pairing": {
+    "ErrorPairingCode": "페어링 코드를 가져오지 못했어요. 오류 코드: {res}",
+    "ScanQRCode": "Swing Music 앱에서 QR 코드를 스캔해 이 서버와 페어링하세요."
+  },
+  "PlaylistView": {
+    "AllTracks": "모든 트랙",
+    "Edit": "편집",
+    "LastUpdated": "{date}에 마지막으로 업데이트됨"
+  },
+  "Profile": {
+    "AddUser": "사용자 추가",
+    "ChangeImage": "사진 변경",
+    "ConfirmPassword": "비밀번호 확인",
+    "HiUser": "안녕하세요, {user}님",
+    "ImageTooLarge": "이미지는 5MB 이하여야 해요",
+    "LangNotCurrentlySupported": "현재 지원하지 않는 언어예요",
+    "PasswordAction": "비밀번호 {action}",
+    "PasswordMismatch": "비밀번호가 일치하지 않아요",
+    "RemoveImage": "사진 삭제",
+    "SelectLanguage": "선호하는 언어를 입력하세요",
+    "Username": "사용자 이름"
+  },
+  "ProfileDropdown": {
+    "HiUser": "안녕하세요, {user}님",
+    "QuickScan": "빠른 스캔"
+  },
+  "Requests": {
+    "Album": {
+      "AlbumNotCreatedYet": "아직 생성되지 않은 앨범이에요!"
+    },
+    "Artists": {
+      "ArtistNotFound": "아티스트를 찾을 수 없어요"
+    },
+    "Collections": {
+      "AddOrRemCollSuccess": "{payload} 페이지에 {command}",
+      "CollectionAlreadyPresent": "{payload}은(는) 이미 컬렉션에 있어요"
+    },
+    "Playlists": {
+      "AddedToPlaylist": "{name}에 추가됨",
+      "AlreadyExists": "이미 존재하는 재생 목록이에요",
+      "BannerImageRemoved": "배너 이미지가 제거되었어요",
+      "BannerImageRemovedError": "배너 이미지를 제거할 수 없어요",
+      "CreatedSuccesfully": "재생 목록이 생성되었어요!",
+      "Deleted": "재생 목록이 삭제되었어요",
+      "ErrUnsupportedImage": "실패: 지원하지 않는 이미지",
+      "NotFound": "재생 목록을 찾을 수 없어요",
+      "TrackAlreadyPresent": "이미 재생 목록에 있는 트랙이에요",
+      "TrackRemoved": "트랙이 제거되었어요",
+      "TrackRemovedError": "트랙을 제거할 수 없어요",
+      "Updated": "재생 목록이 업데이트되었어요!",
+      "TrackMoveError": "트랙을 옮길 수 없어요"
+    },
+    "RootDirs": {
+      "ErrorAdding": "루트 디렉토리 추가 중 오류가 발생했어요",
+      "ErrorRemoving": "루트 디렉토리 제거 중 오류가 발생했어요",
+      "FullScanStarted": "전체 스캔이 시작되었어요",
+      "QuickScanStarted": "빠른 스캔이 시작되었어요",
+      "ScanError": "스캔 시작 중 오류가 발생했어요",
+      "Success": "루트 디렉토리가 구성되었어요"
+    }
+  },
+  "RightSidebar": {
+    "BackToQueue": "대기열로 돌아가기",
+    "NoQueueDescription": "곡 재생을 시작하면 여기에 나타납니다.",
+    "NoQueueTitle": "대기열에 곡이 없습니다",
+    "NowPlaying": "현재 재생",
+    "Shuffle": "셔플",
+    "SimilarTracks": "유사한 트랙"
+  },
+  "Search": {
+    "BackToQueue": "대기열로 돌아가기",
+    "GoToSearch": "검색으로 이동",
+    "NoResultsDescription": "검색 결과를 찾을 수 없습니다.",
+    "NoResultsTitle": "결과 없음",
+    "NoTracksTitle": "트랙 없음",
+    "SearchPlaceholder": "검색어를 입력하세요",
+    "TopResult": "최고 결과",
+    "top": "상위",
+    "Era": "{era} 시대",
+    "From": "수록 작품",
+    "composer": "작곡가",
+    "performer": "연주자",
+    "work": "작품",
+    "movement": "악장"
+  },
+  "SearchInput": {
+    "BackToQueue": "대기열로 돌아가기",
+    "GoToSearch": "검색으로 이동"
+  },
+  "Settings": {
+    "About": {
+      "Developer": "Swing Music은 GitHub의 {link}가 사랑을 담아 제작했습니다. 이 소프트웨어가 마음에 드신다면, GitHub에서 Star를 남겨 주세요. 저도 개발하는 것을 즐기는 만큼 여러분도 즐겨주시면 좋겠어요. 😁🤗",
+      "GetInTouchDescription": "제 작업이 마음에 드시고 인사하고 싶으시다면, 연락을 기다리겠습니다.",
+      "GetInTouchTitle": "연락하기",
+      "LicenseDesc": "라이선스 키, 구독, 승인된 기기를 관리하세요",
+      "LicenseDisplayName": "라이선스 및 구독",
+      "LicenseTitle": "라이선스",
+      "LinksContribute": "기여하기",
+      "LinksDocs": "문서",
+      "LinksGitHub": "GitHub에서 Star 남기기",
+      "LinksIssue": "문제 보고",
+      "LinksTitle": "링크",
+      "SendEmail": "이메일 보내기",
+      "Title": "정보"
+    },
+    "Accounts": {
+      "Desc": "QR 코드로 모바일 클라이언트에 로그인하세요",
+      "Title": "계정"
+    },
+    "AppWidth": {
+      "Extend": "전체 너비",
+      "ExtendDesc": "사용 가능한 화면 너비를 모두 사용하도록 앱을 확장해요"
+    },
+    "Audio": {
+      "CrossfadeDuration": {
+        "Description": "크로스페이드 길이(초)",
+        "Title": "크로스페이드 길이"
+      },
+      "LegacyStreaming": {
+        "Description": "재생에 문제가 있을 때 켜 주세요",
+        "Title": "레거시 스트리밍 사용"
+      },
+      "Playback": "재생",
+      "PlaybackDesc": "오디오 재생 관련 설정",
+      "StreamingQuality": {
+        "1024Flac": "높음 (1024kbps) (FLAC)",
+        "128": "128kbps",
+        "320": "320kbps",
+        "640Flac": "중간 (640kbps) (FLAC)",
+        "96": "96kbps",
+        "Description": "음악 스트리밍 품질을 선택하세요",
+        "Original": "원본",
+        "Title": "스트리밍 품질"
+      },
+      "Title": "오디오",
+      "UseCrossfade": {
+        "Description": "현재 트랙을 페이드아웃하면서 다음 트랙을 페이드인해요",
+        "Title": "크로스페이드 사용"
+      },
+      "UseSilence": {
+        "Description": "트랙 사이의 무음 구간을 자동으로 건너뛰어요",
+        "Title": "무음 구간 제거"
+      },
+      "RemoteControl": {
+        "Description": "다른 기기의 재생을 제어하고, 다른 기기에서도 제어할 수 있어요",
+        "Title": "원격 제어"
+      }
+    },
+    "Backup": {
+      "BackupCount": "백업 디렉토리에 {count} 개의 백업이 있습니다.",
+      "BackupSuccess": "백업이 생성되었어요",
+      "CollectionCount": "{count} 개의 컬렉션",
+      "FavoriteCount": "{count} 개의 즐겨찾기",
+      "PlaylistCount": "{count} 개의 재생 목록",
+      "RestoreAllButton": "모두 복원",
+      "RestoreBackup": "백업 복원",
+      "RestoreButton": "복원",
+      "ScrobbleCount": "{count} 개의 스크로블",
+      "ThankYouMessage": "Swing Music을 후원해 주셔서 감사해요!",
+      "Title": "백업"
+    },
+    "Cancel": "취소",
+    "ContextChildren": {
+      "ShowMode": "우클릭 메뉴 하위 항목 표시 방식"
+    },
+    "Experimental": "실험적",
+    "General": {
+      "AlbumInfoSettingsDesc": "앨범 정보 관련 설정",
+      "Albums": {
+        "AlbumAsSingles": {
+          "Description": "앨범에 최소 두 개의 트랙이 있어야 해요",
+          "Title": "트랙이 하나인 앨범을 싱글로 표시"
+        },
+        "Classical": {
+          "Desc": "앨범에 클래식 음악 지원을 활성화해요",
+          "Title": "클래식 음악 지원 사용"
+        },
+        "CleanTitles": {
+          "Description": "제목에서 괄호 안 텍스트를 제거하고 가능하면 따로 처리해요",
+          "Title": "앨범 제목 정리"
+        },
+        "MergeAlbum": {
+          "Description": "같은 앨범의 모든 버전을 하나의 앨범으로 병합해요",
+          "Title": "앨범 버전 병합"
+        }
+      },
+      "ArtistSeparatorDesc": "아티스트 구분자 맞춤 설정",
+      "Artists": {
+        "ArticleAwareDesc": "아티스트 이름을 정렬할 때 관사(The, A, An 등)를 무시해요",
+        "ArticleAwareTitle": "관사를 고려한 정렬",
+        "JumpToArtistDesc": "아티스트를 검색하면 아티스트 페이지가 열려요",
+        "JumpToArtistTitle": "아티스트로 이동"
+      },
+      "ArtistsDesc": "아티스트 설정 맞춤 구성",
+      "BackupMainDesc": "라이브러리 데이터를 백업하고 복원하세요",
+      "Backups": {
+        "AutomaticBackups": {
+          "Description": "6시간마다 데이터를 자동으로 백업해요",
+          "Title": "자동 백업"
+        },
+        "BackupNow": {
+          "Description": "백업 디렉토리: ~/swingmusic.backups",
+          "Title": "지금 백업"
+        }
+      },
+      "CircularArtist": {
+        "Description": "기본 그라데이션 레이아웃 대신 단순한 원형 이미지를 사용해요",
+        "Title": "단순한 아티스트 페이지 헤더"
+      },
+      "FolderListMode": {
+        "Title": "폴더를 목록 모드로 표시"
+      },
+      "Language": {
+        "Title": "언어"
+      },
+      "MainSettingsDescription": "사용자 인터페이스의 여러 부분에 대한 설정이에요.",
+      "NowPlaying": {
+        "DisableNPTitle": "왼쪽 사이드바에서 앨범 아트 숨기기",
+        "FavoriteInline": {
+          "Description": "트랙 길이 옆에 즐겨찾기 버튼을 표시해요",
+          "Title": "인라인 즐겨찾기 아이콘 표시"
+        },
+        "HighlightFavorite": {
+          "Description": "즐겨찾는 트랙에는 항상 즐겨찾기 버튼을 표시해요",
+          "Title": "즐겨찾는 트랙 강조"
+        },
+        "OnTabTitle": {
+          "Description": "현재 페이지 정보 대신 현재 재생 중인 트랙 정보를 표시해요",
+          "Title": "탭 제목에 현재 재생 트랙 표시"
+        }
+      },
+      "RootDirs": {
+        "EnablePeriodicScans": "주기적 스캔 사용",
+        "PeriodicScanInterval": "주기적 스캔 간격(분)",
+        "ShowPlaylistInFolders": {
+          "Description": "폴더 화면에서 재생 목록과 즐겨찾기를 탐색해요 (모바일 앱용)",
+          "Title": "폴더 보기에 재생 목록 표시"
+        },
+        "UseWatchdog": "루트 디렉토리에서 새 음악 감시"
+      },
+      "Separators": {
+        "AddAnother": "추가하기...",
+        "Description": "아티스트와 앨범 아티스트를 구분하는 데 사용돼요",
+        "Hint": "구분자를 입력한 뒤 {enter} 또는 {comma}를 눌러 추가하세요.",
+        "Locked": "항상 구분자로 사용돼요",
+        "Title": "구분자"
+      },
+      "Sidebar": {
+        "Description": "CTRL + B",
+        "Title": "오른쪽 사이드바 전환"
+      },
+      "TrackInfoSettingsDesc": "트랙 정보 관련 설정",
+      "Tracks": {
+        "HideRemaster": {
+          "Description": "가능하면 트랙 제목에서 리마스터 정보를 제거해요",
+          "Title": "리마스터 정보 숨기기"
+        },
+        "ProcessFeatArtists": {
+          "Description": "제목에서 피처링 아티스트를 제거하고 다른 아티스트와 병합해요",
+          "Title": "피처링 아티스트"
+        },
+        "RemoveProd": {
+          "Description": "트랙 제목에서 'prod.'를 제거해요",
+          "Title": "'prod.' 숨기기"
+        }
+      },
+      "UseNoSidebarTitle": "사이드바 없는 레이아웃 사용"
+    },
+    "License": {
+      "ActivateLicense": "라이선스 {action}",
+      "Amount": "금액",
+      "AuthDevices": "승인된 기기",
+      "AutoRenewOff": "자동 갱신 꺼짐",
+      "CanceledAt": "취소됨 ",
+      "CurrentlyUsed": "현재 라이선스 키를 사용 중인 인스턴스 ({cur}/{tot} 활성)",
+      "Expires": "만료",
+      "GithubSponsorTitle": "GitHub 후원자 혜택",
+      "GithubSponsors": "GitHub 후원자",
+      "LastActivity": "마지막 활동: {time}",
+      "LicenseKey": {
+        "AlreadyHave": "이미 라이선스 키가 있으신가요?",
+        "Info": "라이선스 키 정보",
+        "Paste": "여기에 라이선스 키를 붙여넣으세요:",
+        "Update": "라이선스 키 업데이트:"
+      },
+      "LogInToGithub": "GitHub로 로그인",
+      "Manage": "{lic} 관리 ↗",
+      "NewOrUpServerName": "서버 이름 {action}:",
+      "NoActiveSub": "활성 구독 없음",
+      "NoActiveSubDesc": "구독하고 모든 프리미엄 기능을 이용해 보세요.\n 아래 링크에서 이용 가능한 요금제와 혜택을 확인하세요.",
+      "NoActivity": "활동 없음",
+      "NoGithubLogin": "Swing Music 프리미엄은 모든 GitHub 후원자에게 제공돼요. GitHub로 로그인해 이용하세요.",
+      "RefreshStatus": "상태 새로고침",
+      "Renewal": "갱신",
+      "Revoke": "취소",
+      "SaveChanges": "변경 사항 저장",
+      "SponsorOnGithub": "GitHub에서 후원하기 ❤️",
+      "Sponsorship": "후원",
+      "Status": "상태",
+      "Subscription": "구독",
+      "ThanksCustName": "안녕하세요 @{cust}님! Swing Music 프리미엄을 이용하실 수 있어요.",
+      "ThanksWithHearts": "응원해 주셔서 감사해요. ❤️❤️",
+      "Tier": "등급",
+      "UnknownError": "알 수 없는 오류가 발생했어요",
+      "ViewPricing": "요금 보기"
+    },
+    "List": {
+      "RootNotConfigured": "루트 디렉토리가 구성되지 않았습니다. 위의 \"구성\" 버튼을 사용하여 구성하세요."
+    },
+    "MasterFlag": {
+      "Show": "마스터 플래그"
+    },
+    "NowPlaying": {
+      "AlbumArt": "왼쪽 사이드바에 앨범 아트 표시",
+      "Description": "현재 재생 중인 곡 관련 설정",
+      "Title": "현재 재생"
+    },
+    "NumberInput": {
+      "InvalidNumber": "유효하지 않은 숫자",
+      "UpdateFailed": "업데이트 실패",
+      "Updated": "업데이트됨"
+    },
+    "Pairing": {
+      "Title": "기기 페어링"
+    },
+    "Plugins": {
+      "LastFM": {
+        "ApiKey": {
+          "Description": "Swing Music 기본값 대신 사용해 Last.fm에 인증해요",
+          "Title": "사용자 지정 API 키 사용"
+        },
+        "ApiSecret": {
+          "Description": "Swing Music 기본값 대신 사용해 스크로블 제출에 서명해요",
+          "Title": "사용자 지정 API 시크릿 사용"
+        },
+        "Authorize": {
+          "Description": "Swing Music이 Last.fm 계정에 접근하도록 허용해요",
+          "Title": "계정 연결"
+        },
+        "Description": "음악을 Last.fm에 스크로블해요",
+        "Title": "Last.fm"
+      },
+      "Lyrics": {
+        "AutoDownload": {
+          "Description": "가사 페이지에 있을 때 없는 가사를 자동으로 다운로드해요",
+          "Title": "가사 자동 다운로드"
+        },
+        "OverrideLocal": {
+          "Description": "로컬에 싱크되지 않은 가사가 있어도 자동으로 가사를 다운로드해요",
+          "Title": "싱크되지 않은 가사 덮어쓰기"
+        },
+        "ToggleLyrics": {
+          "Title": "플러그인 사용"
+        },
+        "TrustCloud": {
+          "Desc": "검증되지 않은 가사는 표시하지 않아요",
+          "Title": "검증된 가사만 표시"
+        }
+      },
+      "LyricsDescription": "인터넷에서 가사를 찾아 표시해요."
+    },
+    "Profile": {
+      "Desc": "프로필과 로그인 정보를 관리하세요",
+      "Title": "프로필"
+    },
+    "RootDirs": {
+      "Change": "루트 디렉토리 변경",
+      "Current": "현재 루트 디렉토리",
+      "Description": "루트 디렉토리 관련 설정",
+      "Title": "루트 디렉토리"
+    },
+    "Save": "저장",
+    "ShowFolders": {
+      "As": "폴더 표시 방식"
+    },
+    "Sidebar": {
+      "UseSidebar": "오른쪽 사이드바 표시"
+    }
+  },
+  "Stores": {
+    "Auth": {
+      "GuestUserAdded": "게스트 사용자가 추가되었어요!",
+      "ProfileUpdated": "프로필이 업데이트되었어요!",
+      "UserAddedSucc": "사용자가 추가되었어요!",
+      "UserDeleted": "{user}이(가) 삭제되었어요!"
+    },
+    "Player": {
+      "AutoplayBlockedError": "페이지 아무 곳이나 누른 뒤 다시 시도해 주세요 (자동 재생 차단됨)",
+      "LoadErrorWithArg": "불러올 수 없어요: {queue}",
+      "PlayerErrorWithArg": "플레이어 오류: {msg}"
+    },
+    "Queue": {
+      "AddedTrack": "트랙 1개를 대기열에 추가했어요"
+    },
+    "Tracklist": {
+      "AddTrackToQueue": "트랙 {n}개를 대기열에 추가했어요"
+    }
+  },
+  "TrackItem": {
+    "AddToFavorites": "즐겨찾기에 추가",
+    "RemoveFromFavorites": "즐겨찾기에서 제거",
+    "RemoveFromQueue": "대기열에서 제거"
+  },
+  "UpNext": {
+    "NextUp": "다음 곡",
+    "PlayNextSong": "다음 곡 재생"
+  },
+  "UpdatePlaylist": {
+    "ImagePosition": "이미지 위치 조정 • {pos} %",
+    "Name": "재생 목록 이름",
+    "SquareCover": "정사각형 커버 이미지 표시"
+  },
+  "UsePlayFrom": {
+    "AlbumTracksNotFound": "앨범 트랙을 찾을 수 없어요",
+    "ArtistTracksNotFound": "아티스트 트랙을 찾을 수 없어요",
+    "FolderTracksNotFound": "폴더 트랙을 찾을 수 없어요"
+  },
+  "Utils": {
+    "FormatTime": {
+      "Hour": "{hrs}시간",
+      "Minute": "{mnt}분",
+      "Second": "{sec}초"
+    },
+    "PlayingFrom": {
+      "FavoriteTracks": "즐겨찾는 트랙",
+      "NoSource": "👻 소스 없음",
+      "SearchFrom": "검색: \"{source}\"",
+      "YourLibrary": "내 라이브러리"
+    }
+  },
+  "Views": {
+    "AlbumViews": {
+      "MoreFrom": "{art}의 다른 앨범",
+      "OtherVersions": "다른 버전",
+      "RelatedAlbums": "관련 앨범",
+      "Released": "{date} 발매"
+    },
+    "ArtistDiscography": {
+      "AllAlbums": "모든 앨범",
+      "Contributions": "참여 작품",
+      "NoContributions": "참여 작품 없음",
+      "NoContributionsDesc": "{artist}의 {type}을(를) 찾을 수 없어요"
+    },
+    "FavCardScroller": {
+      "Desc": "즐겨찾는 {type}이(가) {nelem}개 있어요",
+      "Title": "즐겨찾는 {item}"
+    },
+    "FavoriteTracks": {
+      "Description": "즐겨찾는 트랙이 {n_tr}개 있어요",
+      "ClassicalDescription": "즐겨찾는 악장이 {n_tr}개 있어요",
+      "Title": "즐겨찾는 트랙",
+      "ClassicalTitle": "즐겨찾는 클래식"
+    },
+    "Favorites": {
+      "CountStats": "트랙 {tra}개 • 앨범 {alb}개 • 아티스트 {art}명",
+      "Description": "하트 아이콘을 눌러 트랙, 앨범, 아티스트를 즐겨찾기에 추가할 수 있어요",
+      "NoFavoritesFound": "즐겨찾기가 없어요",
+      "Title": "즐겨찾기",
+      "AllTracks": "전체",
+      "Tracks": "트랙",
+      "Classical": "클래식",
+      "NoClassical": "아직 즐겨찾는 클래식이 없어요",
+      "NoClassicalDescription": "즐겨찾기에 추가한 악장이 여기에 표시돼요",
+      "Works": "작품",
+      "Work": "작품",
+      "Composers": "작곡가",
+      "Composer": "작곡가"
+    },
+    "FolderView": {
+      "FolderIsEmpty": "폴더가 비어 있어요",
+      "NoIndexedTracks": "접근하려는 폴더에 색인된 트랙이 없어요. 이 폴더에 트랙을 추가한 뒤 다시 시도해 주세요",
+      "NoResultFound": "결과가 없어요",
+      "NoTracksForQuery": "이 디렉토리에서 검색어와 일치하는 트랙이나 폴더가 없어요: {query}"
+    },
+    "Header": {
+      "TotalAlbumAndArtists": "라이브러리에 {what} {tot}개가 있어요"
+    },
+    "LyricView": {
+      "NoLyricsFoundFirst": "이 곡의",
+      "NoLyricsFoundSecond": "가사가 없어요",
+      "SearchOnline": "온라인에서 검색",
+      "Searching": "검색 중...",
+      "Unsynced": "싱크 안 됨"
+    },
+    "MixListView": {
+      "MixesBasedOnListening": "믹스 {n}개 • 최근 들은 아티스트 기반",
+      "OtherMixes": "다른 {type} 믹스",
+      "SavedMixes": "저장된 믹스",
+      "mixes": "믹스"
+    },
+    "MixView": {
+      "MixNotFound": "404: 믹스를 찾을 수 없어요"
+    },
+    "NotFound": {
+      "Error": "404! 페이지를 찾을 수 없어요!"
+    },
+    "PlaylistList": {
+      "AllPlaylists": "모든 재생 목록",
+      "Description": "라이브러리에 재생 목록이 {n}개 있어요",
+      "MixesDescription": "저장한 믹스가 {n}개 있어요",
+      "NoItemDescription": "트랙을 우클릭하고 \"재생 목록에 추가\"를 선택해 재생 목록을 만들 수 있어요",
+      "NoMixesFound": "믹스를 찾을 수 없어요",
+      "NoPlaylistsFound": "재생 목록이 없어요",
+      "OtherPlaylists": "다른 재생 목록",
+      "SavedMixes": "저장한 믹스",
+      "SearchMixes": "믹스 검색",
+      "SearchPlaylist": "재생 목록 검색",
+      "Title": "재생 목록"
+    },
+    "PlaylistView": {
+      "AddMoreDesc": "트랙을 우클릭하고 \"재생 목록에 추가\"를 선택해 이 재생 목록에 트랙을 추가하세요",
+      "NoTracks": "이 재생 목록에 트랙이 없어요"
+    },
+    "SearchView": {
+      "NoResults": "{page} 결과 없음",
+      "NoResultsDesc": "결과가 여기에 표시돼요",
+      "ResultsForQuery": "{query}에 대한 결과가 여기에 표시돼요",
+      "TypeToSearch": "입력해서 {what}을(를) 검색하세요",
+      "TypeToSearchTracks": "입력해서 트랙을 검색하세요"
+    },
+    "Stats": {
+      "Description": "지난 한 주의 청취 통계",
+      "Title": "통계"
+    },
+    "WorkView": {
+      "Movements": "{total}개 악장 중 {n}개",
+      "OtherRecordings": "다른 녹음",
+      "MovementCount": "{n}개 악장",
+      "Performers": "연주자",
+      "DedicatedTo": "{name}에게 헌정",
+      "Composed": "작곡",
+      "Published": "출판",
+      "Key": "조성",
+      "Instrumentation": "편성"
+    },
+    "Listening": {
+      "ArtistRank": "아티스트 순위",
+      "ComposerRank": "작곡가 순위",
+      "AlbumRank": "앨범 순위",
+      "OfArtists": "아티스트 {n}명 중",
+      "OfComposers": "작곡가 {n}명 중",
+      "OfAlbums": "앨범 {n}개 중",
+      "TimeListened": "감상 시간",
+      "AllTime": "전체 기간",
+      "ListenedAllTime": "전체 감상 시간",
+      "PlayCount": "재생 횟수",
+      "Plays": "{n}회 재생",
+      "LastPlayed": "마지막 재생 {ago}",
+      "NotPlayed": "아직 재생하지 않았어요",
+      "MostPlayedAlbum": "가장 많이 들은 앨범",
+      "MostPlayedWork": "가장 많이 들은 작품",
+      "TopAlbum": "최다 재생 앨범 ({time})",
+      "TopTrack": "최다 재생 트랙 ({time})",
+      "ShortTime": "{h}시간 {m}분",
+      "ShortMinutes": "{m}분"
+    },
+    "ComposerView": {
+      "Composer": "작곡가",
+      "WorksInLibrary": "라이브러리에 작품 {n}개",
+      "AlbumCount": "앨범 {n}개",
+      "PlayAll": "모두 재생",
+      "ShuffleWorks": "작품 셔플",
+      "Works": "작품",
+      "Movements": "악장",
+      "All": "전체",
+      "Recordings": "녹음 {n}개",
+      "Albums": "앨범",
+      "About": "소개",
+      "ReadMore": "더 보기",
+      "ShowLess": "접기",
+      "SourceLabel": "출처:",
+      "Wikipedia": "위키백과",
+      "Interpreters": "자주 연주한 연주자",
+      "WorkCount": "작품 {n}개",
+      "Performer": "연주자",
+      "Shuffle": "셔플",
+      "Repertoire": "레퍼토리",
+      "With": "{names}와(과) 함께",
+      "ClassicalAlbums": "클래식 앨범",
+      "LiveAlbums": "라이브 앨범",
+      "Soundtracks": "사운드트랙",
+      "Composers": "작곡가",
+      "PerformsWith": "함께 연주한 연주자"
+    },
+    "ClassicalHome": {
+      "Description": "클래식 음악 라이브러리에 오신 걸 환영해요",
+      "Title": "클래식",
+      "Albums": "앨범 {n}개",
+      "Tracks": "트랙 {n}개",
+      "Listened": "{time} 감상",
+      "ContinueListening": "이어서 듣기",
+      "AlbumsTitle": "앨범",
+      "RecentlyAdded": "최근 추가됨",
+      "FavoriteWorks": "즐겨찾는 작품",
+      "Composers": "작곡가",
+      "BrowseByEra": "시대별 둘러보기",
+      "BrowseByInstrument": "악기별 둘러보기",
+      "BrowseByType": "작품 유형별 둘러보기",
+      "ReturnTo": "다시 들을 작품",
+      "Performers": "연주자",
+      "Plays": "{n}회 재생",
+      "Today": "현재"
+    }
+  },
+  "CommandPalette": {
+    "AlbumCount": "앨범 {n}개",
+    "Albums": "앨범",
+    "AlbumsBy": "앨범 · {name}",
+    "Artist": "아티스트",
+    "Artists": "아티스트",
+    "Label": "아티스트나 앨범으로 이동",
+    "Loading": "불러오는 중…",
+    "Move": "이동",
+    "NoMatches": "일치하는 항목이 없어요",
+    "Open": "열기",
+    "Or": "또는",
+    "Placeholder": "아티스트나 앨범으로 이동",
+    "Play": "재생"
+  },
+  "EditArtist": {
+    "ApplyCrop": "자르기 적용",
+    "Back": "뒤로",
+    "Cancel": "취소",
+    "CropSubtitle": "정사각형, 1:1",
+    "CropTitle": "이미지 자르기",
+    "DisplayName": "표시 이름",
+    "DisplayNameHelp": "아티스트 페이지에만 표시돼요. 기본값을 쓰려면 비워 두세요.",
+    "DragToReposition": "드래그해서 위치 조정",
+    "EditArtist": "아티스트 편집",
+    "Save": "저장",
+    "Title": "아티스트 편집",
+    "Zoom": "확대/축소"
+  },
+  "RemoteControl": {
+    "App": "{platform}용 Swing Music",
+    "Connecting": "연결 중…",
+    "Controlling": "재생 중인 기기",
+    "Devices": "기기",
+    "Disconnect": "연결 해제",
+    "DisconnectedHelp": "이 브라우저는 단독으로 재생해요. 다른 기기에서 이 브라우저를 보거나 제어할 수 없어요.",
+    "DisconnectedTitle": "연결 끊김",
+    "Idle": "대기 중",
+    "NoOtherDevices": "다른 기기가 없어요",
+    "NoOtherDevicesHelp": "다른 기기에서 Swing Music을 열고 여기서 쓰는 계정과 같은 계정으로 로그인하세요.",
+    "OtherDevices": "다른 기기",
+    "NotConnected": "연결되지 않음",
+    "PlayingOn": "재생 기기",
+    "Reconnect": "다시 연결",
+    "ThisBrowser": "이 브라우저"
+  },
+  "ImagePicker": {
+    "Change": "변경",
+    "NewImage": "새 이미지",
+    "CurrentImage": "현재 이미지",
+    "Unsaved": "저장 안 됨",
+    "Upload": "업로드",
+    "Crop": "자르기",
+    "DropTitle": "놓아서 아티스트 이미지로 사용",
+    "DropSubtitle": "다음 단계에서 정사각형으로 자르게 돼요",
+    "Help": "이 창 아무 곳에나 이미지를 놓거나 붙여 넣으세요."
+  },
+  "EditableImage": {
+    "PasteTarget": "이미지를 붙여 넣어 아티스트 이미지를 바꾸세요"
+  },
+  "YMNav": {
+    "Brand": "Swing Music",
+    "Home": "Home",
+    "Search": "Search",
+    "Tracks": "My tracks",
+    "Albums": "Albums",
+    "Artists": "Artists",
+    "Playlists": "Playlists",
+    "Downloads": "Downloads",
+    "NowPlaying": "Now playing",
+    "Scan": "Scan library",
+    "Scanning": "Scanning...",
+    "ScanStarted": "Library scan started",
+    "ScanFailed": "Could not start the scan",
+    "Settings": "Settings",
+    "Menu": "Menu",
+    "SearchPlaceholder": "Tracks, albums, artists"
+  },
+  "YMHome": {
+    "Subtitle": "Your music, your mixes, your mood",
+    "MyMix": "My mix",
+    "FilterAll": "For me",
+    "FilterEnergetic": "Energetic",
+    "FilterCalm": "Calm",
+    "RecentlyPlayed": "Recently played",
+    "RecentlyAdded": "Recently added",
+    "ForYou": "For you",
+    "GoodNight": "Good night, {name}",
+    "GoodMorning": "Good morning, {name}",
+    "GoodDay": "Good day, {name}",
+    "GoodEvening": "Good evening, {name}"
+  },
+  "YMTile": {
+    "Play": "Play",
+    "Pause": "Pause",
+    "AddToQueue": "Add to queue"
+  },
+  "YMTrack": {
+    "Like": "Like"
+  },
+  "YMPlayer": {
+    "NothingPlaying": "Nothing playing",
+    "Play": "Play",
+    "Pause": "Pause",
+    "Next": "Next",
+    "Previous": "Previous",
+    "Shuffle": "Shuffle",
+    "Queue": "Queue",
+    "Lyrics": "Lyrics",
+    "Volume": "Volume"
+  },
+  "YMNowPlaying": {
+    "Close": "Close",
+    "LoadingLyrics": "Loading lyrics...",
+    "NoLyrics": "No lyrics for this track"
+  },
+  "YMQueue": {
+    "Title": "Queue",
+    "Empty": "The queue is empty",
+    "Close": "Close",
+    "Remove": "Remove",
+    "Clear": "Clear queue"
+  },
+  "YMLibrary": {
+    "MyTracks": "My tracks",
+    "Albums": "Albums",
+    "Artists": "Artists",
+    "Subtitle": "Everything in your library",
+    "Shuffle": "Shuffle",
+    "More": "Show more",
+    "Empty": "Nothing here yet",
+    "AlbumsCount": "{n} albums"
+  },
+  "YMDownloads": {
+    "Title": "Downloads",
+    "Subtitle": "Paste a SoundCloud or Yandex Music link: a track, an album or a playlist. Duplicates are skipped, tags, covers and lyrics are filled in.",
+    "Placeholder": "https://music.yandex.ru/album/... or https://soundcloud.com/...",
+    "Download": "Download",
+    "Submitting": "Sending...",
+    "History": "Recent jobs",
+    "Empty": "No downloads yet",
+    "SubmitError": "Could not start the download",
+    "States": {
+      "queued": "queued",
+      "resolving": "resolving",
+      "downloading": "downloading",
+      "finished": "done",
+      "error": "error"
+    }
+  }
+}

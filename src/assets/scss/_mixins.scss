@@ -1,0 +1,178 @@
+@mixin ximage {
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+// media query mixins
+@mixin smallestPhones {
+  @media only screen and (max-width: 320px) {
+    @content;
+  }
+}
+
+@mixin smallerPhones {
+  @media only screen and (max-width: 360px) {
+    @content;
+  }
+}
+
+@mixin smallPhones {
+  @media only screen and (max-width: 420px) {
+    @content;
+  }
+}
+
+/* This query is "synced" with content-width.ts values */
+@mixin mediumPhones {
+  @media only screen and (max-width: 460px) {
+    @content;
+  }
+}
+
+/* This query is "synced" with content-width.ts values */
+@mixin largePhones {
+  @media only screen and (max-width: 660px) {
+    @content;
+  }
+}
+
+/* This query is "synced" with content-width.ts and index.ts values */
+@mixin allPhones {
+  @media only screen and (max-width: 900px) {
+    @content;
+  }
+}
+
+@mixin for-desktop-down {
+  @media only screen and (max-width: 1600px) {
+    @content;
+  }
+}
+
+// hide scrollbar
+@mixin hideScrollbars {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+
+  &::-webkit-scrollbar {
+    display: none !important;
+  }
+}
+
+// a row's track number that gives way to a sliding heart on row hover
+// a row's heart, hidden until the row is hovered
+@mixin fav-hidden($scale: 0.8) {
+    visibility: hidden;
+    opacity: 0;
+    transform: scale($scale) translateX(0.5rem);
+    transition: none;
+}
+
+// a hovered row's heart, revealed after $fav-reveal-delay
+@mixin fav-revealed($scale: 0.8) {
+    visibility: visible;
+    opacity: 1;
+    transform: scale($scale);
+    transition:
+        opacity 0.2s ease-out $fav-reveal-delay,
+        transform 0.2s ease-out $fav-reveal-delay,
+        visibility 0s $fav-reveal-delay;
+}
+
+@mixin fav-index {
+    > .index {
+        font-size: 0.8rem;
+        width: 100%;
+        position: relative;
+        height: 3rem;
+        display: flex;
+        justify-content: center;
+
+        .text {
+            opacity: 0.5;
+            margin: auto 0;
+            transform: translateX($smaller);
+            width: 100%;
+        }
+
+        // centered where .text puts the number
+        .heart-icon {
+            position: absolute;
+            left: $smaller;
+            width: 100%;
+            display: grid;
+            height: 100%;
+            align-content: center;
+            justify-items: center;
+            transform: translateX(-1.5rem);
+
+            button {
+                display: grid;
+                place-items: center;
+                border: none;
+                width: 2rem;
+                height: 2rem;
+                padding: 0;
+                background-color: transparent;
+            }
+        }
+    }
+
+    &:hover .index.ready {
+        .text {
+            transition: all 0.25s $fav-reveal-delay;
+
+            transform: translateX(0);
+            opacity: 0;
+        }
+
+        .heart-icon {
+            transition: all 0.2s $fav-reveal-delay;
+            transform: translateX(0);
+            opacity: 1;
+            visibility: visible;
+        }
+    }
+
+    .index {
+        overflow: unset !important;
+
+        .heart-icon {
+            opacity: 0;
+            visibility: hidden;
+        }
+    }
+}
+
+// the space and line above a work in the now playing queue, and below the
+// queue's last work, inside the row's measured height
+@mixin queue-work-lines {
+    position: relative;
+
+    &.above {
+        padding-top: 1.25rem;
+    }
+
+    &.below {
+        padding-bottom: 1.25rem;
+    }
+
+    &.above::before,
+    &.below::after {
+        content: '';
+        position: absolute;
+        left: 0.75rem;
+        right: 0.5rem;
+        height: 1px;
+        background-color: $gray5;
+    }
+
+    &.above::before {
+        top: calc(0.625rem - 0.5px);
+    }
+
+    &.below::after {
+        bottom: calc(0.625rem - 0.5px);
+    }
+}

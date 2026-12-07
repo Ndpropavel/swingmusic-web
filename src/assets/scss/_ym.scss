@@ -1,0 +1,214 @@
+// nloverx Music pages: near-black surfaces, big posters, purple accents.
+.ym-page {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-bottom: 2rem;
+}
+
+.ym-page-head {
+    margin: 0.5rem 0 1.25rem;
+
+    h1 {
+        font-size: clamp(1.6rem, 2.4vw, 2.4rem);
+        font-weight: 800;
+        margin: 0;
+        color: #fff;
+        letter-spacing: -0.02em;
+    }
+}
+
+.ym-page-sub {
+    margin: 0.4rem 0 0;
+    color: #8f8f96;
+    font-size: 0.92rem;
+}
+
+.ym-count {
+    color: #8f8f96;
+    font-size: 0.85rem;
+}
+
+.ym-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    align-items: center;
+}
+
+.ym-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    border: none;
+    border-radius: 999px;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.08);
+    color: #e4e4e8;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+
+    :deep(svg) {
+        width: 0.9rem;
+        height: 0.9rem;
+    }
+
+    &:hover:not(:disabled) {
+        background: rgba(255, 255, 255, 0.14);
+    }
+
+    &.on {
+        background: #fff;
+        color: #000;
+    }
+
+    &:disabled {
+        opacity: 0.5;
+        cursor: default;
+    }
+}
+
+.ym-chip-brand {
+    background: var(--nx-accent);
+    color: #fff;
+
+    &:hover:not(:disabled) {
+        background: var(--nx-accent-strong);
+    }
+}
+
+.ym-section {
+    margin-bottom: 2.25rem;
+
+    h2 {
+        font-size: 1.3rem;
+        font-weight: 700;
+        margin: 0 0 0.9rem;
+        color: #fff;
+    }
+}
+
+.ym-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+    gap: 1.25rem 1rem;
+}
+
+.ym-grid-large {
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+}
+
+.ym-rows {
+    display: flex;
+    flex-direction: column;
+    max-width: 52rem;
+}
+
+.ym-rows-wide {
+    max-width: none;
+}
+
+.ym-skeleton {
+    aspect-ratio: 1 / 1;
+    border-radius: 0.75rem;
+    background: linear-gradient(90deg, #1a1a1d 25%, #232327 50%, #1a1a1d 75%);
+    background-size: 200% 100%;
+    animation: ym-shimmer 1.4s infinite;
+}
+
+@keyframes ym-shimmer {
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+}
+
+.ym-empty {
+    color: #8f8f96;
+    padding: 2rem 0;
+}
+
+.ym-more {
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-top: 1rem;
+    background: rgba(255, 255, 255, 0.08);
+    color: #e4e4e8;
+    border: none;
+    border-radius: 999px;
+    padding: 0.6rem 1.5rem;
+    cursor: pointer;
+    font-weight: 600;
+
+    &:hover {
+        background: rgba(255, 255, 255, 0.14);
+    }
+}
+
+.ym-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    color: inherit;
+    text-decoration: none;
+    min-width: 0;
+
+    &:hover .ym-card-art {
+        background-color: #35353a;
+    }
+}
+
+.ym-card-art {
+    aspect-ratio: 1 / 1;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    background: #232327;
+    display: grid;
+    place-items: center;
+    transition: background-color 0.15s ease;
+
+    &.round {
+        border-radius: 50%;
+    }
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.ym-card-ph {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #8b8b93;
+}
+
+.ym-card-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #f2f2f3;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ym-card-sub {
+    font-size: 0.8rem;
+    color: #8f8f96;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+    .ym-grid {
+        grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
+        gap: 1rem 0.75rem;
+    }
+}

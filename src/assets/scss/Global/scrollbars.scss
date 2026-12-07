@@ -1,0 +1,30 @@
+/*
+ * Scrollbars have no background, and their thumb shows only while the
+ * element scrolls. App.vue sets `data-scrolling` on the scrolling element.
+ */
+* {
+    scrollbar-width: auto;
+    scrollbar-color: transparent transparent;
+}
+
+[data-scrolling] {
+    scrollbar-color: $gray2 transparent;
+}
+
+/* Safari, which has no scrollbar-color */
+@supports not (scrollbar-color: auto) {
+    ::-webkit-scrollbar,
+    ::-webkit-scrollbar-track {
+        width: 12px;
+        background-color: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background-color: transparent;
+        border-radius: 16px;
+    }
+
+    [data-scrolling]::-webkit-scrollbar-thumb {
+        background-color: $gray2;
+    }
+}

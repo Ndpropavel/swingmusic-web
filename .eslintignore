@@ -1,0 +1,8 @@
+node_modules
+dist
+dev-dist
+public
+workers
+# the pinned vue-eslint-parser crashes on this file (TS generics);
+# the build type-checks it
+src/components/modals/CrudPage.vue

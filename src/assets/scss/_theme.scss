@@ -1,0 +1,25 @@
+// nloverx Music palette. Single source of truth for the purple brand look;
+// Yandex-era yellow (#ffcc00) is gone — every component reads these vars.
+
+:root {
+    --nx-accent: #8c4df2;
+    --nx-accent-rgb: 140, 77, 242;
+    --nx-accent-strong: #9d68f5;
+    --nx-accent-soft: rgba(140, 77, 242, 0.16);
+    --nx-bg: #0b0b0f;
+    --nx-bg-elev: #141318;
+    --nx-bg-card: #18161e;
+    --nx-line: rgba(255, 255, 255, 0.07);
+    --nx-text: #f2f2f5;
+    --nx-text-dim: #8f8b9c;
+    --nx-white: #ffffff;
+    --nx-danger: #ff6b6b;
+    --nx-ok: #5ef784;
+}
+
+$accent: #8c4df2;
+$accent-hover: #9d68f5;
+$accent-soft: rgba(140, 77, 242, 0.16);
+$surface: #0b0b0f;
+$elev: #141318;
+$text-dim: #8f8b9c;

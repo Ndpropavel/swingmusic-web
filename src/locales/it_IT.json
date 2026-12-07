@@ -1,0 +1,1145 @@
+{
+  "Accounts": {
+    "Admin": "Admin",
+    "AdminDesc": "Può far tutto",
+    "AllUsers": "Tutti gli utenti",
+    "EnableGuestAccess": "Abilita accesso ospite",
+    "EnableGuestAccessDesc": "Permetti utenti di accedere a questo sito senza un account",
+    "NewUser": "Nuovo utente",
+    "NoSelfDelete": "Non puoi cancellare te stesso!",
+    "ShowUsersOnLogin": "Mostra utenti durante l'accesso",
+    "ShowUsersOnLoginDesc": "Mostra un elenco di utenti disponibili durante l'accesso"
+  },
+  "AlbumView": {
+    "AlbumBy": "Album di ",
+    "DiskNumber": "Disco {num}",
+    "GenreBanner": {
+      "GenreDoesNotExist": "Nessun genere",
+      "GenreExists": "Generi"
+    },
+    "PlayDisc": "Riproduci disco",
+    "TrackCount": "Traccia | Tracce"
+  },
+  "ArtistCard": {
+    "TrackCount": "{count} Traccia | {count} Tracce"
+  },
+  "ArtistView": {
+    "LoadMore": "Carica altri",
+    "NoTracks": "Nessuna traccia",
+    "RepeatOptions": {
+      "All": "Ripeti tutte",
+      "None": "Nessuna ripetizione",
+      "One": "Ripeti singola"
+    },
+    "Title": "Artista"
+  },
+  "AuthLogin": {
+    "Back": "Indietro",
+    "BackToSelection": "Torna alla selezione",
+    "ContinueAsGuest": "O continua come ospite",
+    "EnterPassword": "Inserisci password",
+    "EnterUsername": "Inserisci nome utente",
+    "WelcomeBack": "Bentornato"
+  },
+  "BottomBar": {
+    "VolumeLabel": "Volume {percent} percento",
+    "Favorite": "Preferita",
+    "GoToNowPlaying": "Vai a in riproduzione",
+    "PlaceholderArtist": "Benvenuto a Swing Music",
+    "PlaceholderTitle": "Benvenuto",
+    "RepeatOptions": {
+      "All": "Ripeti tutte",
+      "None": "Nessuna ripetizione",
+      "One": "Ripeti singola"
+    },
+    "Shuffle": "Mescola"
+  },
+  "Bubbles": {
+    "DropHere": "RILASCIA TRACCE QUA"
+  },
+  "CardList": {
+    "SortBy": "Ordina per",
+    "SortByOptions": {
+      "AlbumArtists": "Artista",
+      "CreatedDate": "Aggiunto in data",
+      "Date": "Anno di rilascio",
+      "Duration": "Durata",
+      "LastPlayed": "Ultima riproduzione",
+      "Name": "Nome",
+      "NoOfAlbums": "No. di album",
+      "PlayCount": "Numero di rip.",
+      "PlayDuration": "Durata riproduzione",
+      "Title": "Titolo",
+      "TrackCount": "N. di tracce"
+    }
+  },
+  "ChartItem": {
+    "ArtistPlays": "{count} ascolti totali"
+  },
+  "ChartItemGroup": {
+    "FetchingData": "recupero dati...",
+    "NoDataFound": "Nessun dato trovato per il periodo specificato: {per}"
+  },
+  "Charts": {
+    "ChartsDescription": "Gli artisti, album e canzoni più ascoltate",
+    "ChartsTitle": "Classifiche"
+  },
+  "Common": {
+    "Activate": "Attiva",
+    "Album": "Album | Album",
+    "AlbumArtist": "Artista Album",
+    "All": "Tutte",
+    "AppTitle": "Swing Music",
+    "Appearance": "Aspetto",
+    "Appearances": "Comparse",
+    "Artist": "Artista | Artisti",
+    "Ascending": "Crescente",
+    "Autodetect": "autorileva",
+    "Backup": "Backup",
+    "Bitrate": "Bitrate",
+    "BuiltBy": "creato da @cwilvx ↗",
+    "Change": "Cambia",
+    "Compilations": "Raccolta | Raccolte",
+    "Configure": "Configura",
+    "ConfirmPass": "Conferma password",
+    "Connect": "Collega",
+    "Continue": "Continua",
+    "Create": "Crea",
+    "CreateAccount": "Crea account",
+    "DateAdded": "Data di aggiunta",
+    "Default": "Default",
+    "Delete": "Elimina",
+    "Descending": "Decrescente",
+    "Details": "Dettagli",
+    "Disc": "Disco",
+    "Discography": "Discografia {artist}",
+    "Disconnect": "Scollega",
+    "Duration": "Durata",
+    "FileName": "Nome File",
+    "Finish": "Termina",
+    "Folders": "Cartelle",
+    "HiSpace": "Ciao ",
+    "Image": "Immagine",
+    "LastPlayed": "Ultima riproduzione",
+    "Library": "Libreria",
+    "LogIn": "Accedi",
+    "LogOut": "Scollegati",
+    "Lyrics": "Testi canzoni",
+    "Modify": "Modifica",
+    "New": "Nuovo",
+    "NoResults": "Nessun risultato",
+    "NoSearchResults": "Non riesco a trovare nessun risultato per la tua ricerca.",
+    "NoTrackResults": "Nessun risultato trovato nelle tracce",
+    "NoTracks": "Nessuna traccia",
+    "NotificationError": "È avvenuto un errore!",
+    "NotificationErrorWithArg": "Fallito: {error}",
+    "NotificationFunnyError": "È successo qualcosa di divertentemente inaspettato!",
+    "NowPlaying": "In riproduzione",
+    "Other": "Altre",
+    "Password": "Password",
+    "Periods": {
+      "AllTime": "Sempre",
+      "Month": "Mese | Mesi",
+      "MonthShort": "me",
+      "OnceShort": "una volta",
+      "Week": "Settimana | Settimane",
+      "Year": "Anno | Anni",
+      "YearShort": "an"
+    },
+    "Pinned": "Fissato",
+    "Play": "Riproduci",
+    "PlayCount": "Numero di riproduzioni",
+    "PlayDuration": "Durata di riproduzione",
+    "Playlist": "Playlist",
+    "Playlists": "Playlists",
+    "Plugins": "Plugins",
+    "Recents": "Recenti",
+    "ReleaseDate": "Data di rilascio",
+    "FullScan": "Scansione completa",
+    "Saving": "Salvataggio",
+    "Search": "Trova",
+    "SearchResults": "Risultati della ricerca",
+    "SeeAll": "Vis. Tutti",
+    "Settings": "Impostazioni",
+    "SimilarArtists": "Artisti simili",
+    "Singles": "EP & Singles",
+    "SwingMusic": "Swing Music",
+    "Title": "Titolo",
+    "TopResult": "Risultati migliori",
+    "Track": "Traccia | Tracce",
+    "TrackCount": "{count} traccia | {count} tracce",
+    "Unknown": "Sconosciuto",
+    "Update": "Aggiorna",
+    "Username": "Nome utente",
+    "added": "aggiunto",
+    "album": "album | album",
+    "artist": "artista | artisti",
+    "experimental": "sperimentale",
+    "mix": "mix | mixes",
+    "beta": "beta",
+    "new": "nuovo",
+    "premium": "richiede premium",
+    "removed": "rimosso",
+    "selected": "selezionato",
+    "top": "migliori",
+    "track": "traccia | tracce",
+    "update": "aggiornare",
+    "upload": "caricare"
+  },
+  "ConfirmModal": {
+    "Cancel": "Annulla",
+    "Delete": "Elimina"
+  },
+  "Content": {
+    "SettingsDesc": "Personalizza le impostazioni e le tue preferenze"
+  },
+  "CollectionView": {
+    "Kicker": "Raccolta",
+    "Edit": "Modifica",
+    "AlbumCount": "{n} album | {n} album",
+    "ArtistCount": "{n} artista | {n} artisti"
+  },
+  "CrudPage": {
+    "UseGrid": "Usa la griglia degli elementi",
+    "CollectionName": "Nome collezione",
+    "CollectionTitle": " Collezione",
+    "Create": "Crea",
+    "CreateNotification": "Nuova collezione creata",
+    "DeleteButton": "Si, eliminala",
+    "DeleteDescription": "Sei sicuro di voler cancellare questa collezione?",
+    "DeleteNotification": "Collezione eliminata",
+    "DeleteTitle": "Elimina",
+    "Description": "Descrizione",
+    "NewTitle": "Nuova",
+    "Update": "Aggiorna",
+    "UpdateNotification": "Collezione aggiornata",
+    "UpdateTitle": "Aggiorna"
+  },
+  "DropDown": {
+    "SortByUppercase": "ORDINA PER {title} {order}"
+  },
+  "Favorites": {
+    "Album": "Album"
+  },
+  "FavoritesCard": {
+    "FavoriteTracks": "Tracce preferite",
+    "PlaylistUpper": "PLAYLIST"
+  },
+  "FolderView": {
+    "FileCount": "File | Files"
+  },
+  "HomeView": {
+    "ViewHistory": "VEDI CRONOLOGIA",
+    "Browse": {
+      "BrowseList": {
+        "Albums": "Album",
+        "Artists": "Artisti",
+        "FavAlbums": "Album pref.",
+        "FavArtists": "Artisti pref.",
+        "FavTracks": "Tracce pref.",
+        "Favorites": "Preferiti",
+        "Folders": "Cartelle",
+        "Playlists": "Playlist",
+        "Stats": "Statist."
+      },
+      "Title": "Sfoglia libreria"
+    },
+    "Greetings": {
+      "afternoon": "Buon pomeriggio, {name}",
+      "dawn": "Hey there uccello mattutino",
+      "evening": "Buona serata, {name}",
+      "midnight": "Hey animale notturno",
+      "morning": "Buongiorno, {name}"
+    },
+    "Title": "Home",
+    "title": "Home"
+  },
+  "ImageLoader": {
+    "NextPanel": "Pannello copertina successivo",
+    "PrevPanel": "Pannello copertina precedente"
+  },
+  "Languages": {
+    "en_US": "English",
+    "it_IT": "Italiano",
+    "ko": "한국어",
+    "zh_CN": "中文（简体）"
+  },
+  "LeftSidebar": {
+    "FileTypeBitrate": "tipo file • bitrate",
+    "NavItems": {
+      "Favorites": "Preferiti",
+      "Folder": "Cartelle",
+      "Home": "Home",
+      "Playlists": "Playlist",
+      "Search": "Cerca",
+      "Settings": "Impostazioni",
+      "Classical": "Classica"
+    }
+  },
+  "MasterFlag": {
+    "MasterAudioBitrate": "Bitrate audio sorgente - {bitrate} Kbps"
+  },
+  "Menus": {
+    "Artist": {
+      "ThisIsPlaylist": "Questo è {artist}",
+      "PlayNext": "Riproduci dopo la corrente"
+    },
+    "Common": {
+      "AddToCollection": "Aggiungi a collezione",
+      "AddToPlaylist": "Aggiungi a playlist",
+      "AddToQueue": "Aggiungi in coda",
+      "PlayNext": "Riproduci dopo la corrente",
+      "RemoveFromCollection": "Rimuovi oggetto",
+      "RemoveFromPlaylist": "Rimuovi dalla playlist",
+      "RemoveFromQueue": "Rimuovi dalla coda"
+    },
+    "PlayList": {
+      "RemoveFromPlaylist": "Rimuovi dalla playlist"
+    },
+    "Queue": {
+      "AddQueueToPlaylist": "Aggiungi la coda alla playlist",
+      "ArtistName": "Questo è {hash}",
+      "ClearQueue": "Svuota coda",
+      "FavoritesName": "Preferiti",
+      "PlaylistName": "{name} 2.0",
+      "SearchName": "Risultati di ricerca per {query}"
+    },
+    "Track": {
+      "DeleteTrack": "Cancella traccia",
+      "GoToAlbum": "Vai all'album",
+      "GoToArtist": "Vai all'artista",
+      "GoToFolder": "Vai alla cartella",
+      "OpenInFiles": "Apri in file"
+    },
+    "Utils": {
+      "NewCollection": "Nuova collezione",
+      "NewPlaylist": "Nuova playlist",
+      "SearchOn": "Cerca su"
+    }
+  },
+  "Mixes": {
+    "Radio": "Radio",
+    "RadioName": "{title} Radio",
+    "TypeLabel": "Mix {type}",
+    "Types": {
+      "artist": "artista",
+      "track": "traccia"
+    },
+    "SaveMix": "Salva mix",
+    "SavedMix": "Mix salvato",
+    "track": "traccia | tracce"
+  },
+  "Modal": {
+    "DeletePlaylist": "Sei sicuro di voler cancellare questa playlist in modo definitivo?",
+    "UpdatePlaylist": "Aggiorna playlist"
+  },
+  "Nav": {
+    "ResetClient": "Resetta client"
+  },
+  "NavTitles": {
+    "ArtistTracks": "Tracce Artisti",
+    "NowPlaying": "In riproduzione",
+    "Settings": "Impostazioni"
+  },
+  "NewPlaylist": {
+    "CreateButton": "Crea",
+    "NameNotEmpty": "Il nome della playlist non può essere vuoto",
+    "NamePlaceholder": "Inserisci un nome...",
+    "PlaylistName": "Nome playlist",
+    "Title": "Nuova playlist"
+  },
+  "NowPlaying": {
+    "GoToAlbum": "Vai ad album",
+    "GoToPlaySource": "Vai alla posizione della traccia",
+    "Queue": "Coda",
+    "UpNext": "Pros. traccia"
+  },
+  "Onboarding": {
+    "CreateAccountDesc": "Questo account sarà usato per amministrare il server.",
+    "CreateAccountTitle": "Crea account",
+    "ErrorPassDoNotMatch": "Le password non corrispondono",
+    "ErrorPassTooShort": "La password deve essere lunga almeno 8 caratteri",
+    "FilePicker": {
+      "Help": "Usa (⌘/Ctrl o Shift) + click per selezionare cartelle multiple",
+      "Selected": "{sel} selezionate",
+      "ThisFolderHelp": ". (questa cartella)"
+    },
+    "Finish": {
+      "ConfirmButton": "Clicca il pulsante sotto per proseguire nella tua libreria.",
+      "Processing": "Swing Music sta scansionando le tue cartelle selezionate. Attendi ...",
+      "TitleAlmostDone": "Ci sei quasi!",
+      "TitleDone": "Hai finito! 🎉"
+    },
+    "RootDirs": {
+      "AddFolders": "Aggiungi cartelle",
+      "ErrorSelectRootFolder": "Seleziona una cartella radice",
+      "FolderSelected": "{n} cartella selezionata | {n} cartelle selezionate",
+      "FolderSelectedDesc": "Seleziona cartella per effettuarne la scansione",
+      "HomeDir": "Cartella home",
+      "HomeDirDesc": "Scansiona tutte le cartelle in ",
+      "SpecificFolder": "Cartella specifica",
+      "Title": "Configura cartelle musicali",
+      "TitleDesc": "Dove vuoi che Swing Music cerchi le tue tracce musicali?"
+    },
+    "Welcome": {
+      "GetStarted": "Iniziamo",
+      "Tagline": "Clicca il pulsante sotto per creare il tuo primo account",
+      "Title": "Benvenuto a"
+    }
+  },
+  "Pairing": {
+    "ErrorPairingCode": "Errore nel recupero del codice di pairing. Codice di errore: {res}",
+    "ScanQRCode": "Scansiona il QRCode con l'app Swing Music per accedere automaticamente a questo server."
+  },
+  "PlaylistView": {
+    "AllTracks": "Tutte le tracce",
+    "Edit": "Modifica",
+    "LastUpdated": "Aggiornato in {date}"
+  },
+  "Profile": {
+    "AddUser": "Aggiungi utente",
+    "ChangeImage": "Cambia foto",
+    "ConfirmPassword": "Conferma password",
+    "HiUser": "Ciao {user}",
+    "ImageTooLarge": "Le immagini devono essere di 5MB o meno",
+    "LangNotCurrentlySupported": "Lingua non supportata attualmente",
+    "PasswordAction": "{action} password",
+    "PasswordMismatch": "Le password sono diverse",
+    "RemoveImage": "Rimuovi foto",
+    "SelectLanguage": "Inserisci la lingua desiderata",
+    "Username": "Nome utente"
+  },
+  "ProfileDropdown": {
+    "HiUser": "Ciao {user}",
+    "QuickScan": "Scan. veloce"
+  },
+  "Requests": {
+    "Album": {
+      "AlbumNotCreatedYet": "Album non ancora creato!"
+    },
+    "Artists": {
+      "ArtistNotFound": "Artista non trovato"
+    },
+    "Collections": {
+      "AddOrRemCollSuccess": "{payload} {command} dalla pagina",
+      "CollectionAlreadyPresent": "{payload} è già presente nella collezione"
+    },
+    "Playlists": {
+      "AddedToPlaylist": "Aggiunto a {name}",
+      "AlreadyExists": "Questa playlist esiste già",
+      "BannerImageRemoved": "Immagine del banner rimossa",
+      "BannerImageRemovedError": "Non riesco a rimuovere l'immagine del banner",
+      "CreatedSuccesfully": "Playlist creata correttamente!",
+      "Deleted": "Playlist cancellata",
+      "ErrUnsupportedImage": "Fallito: immagine non supportata",
+      "NotFound": "Playlist non trovata",
+      "TrackAlreadyPresent": "La traccia è gia presente nella playlist",
+      "TrackRemoved": "Traccie rimosse",
+      "TrackRemovedError": "Non riesco a rimuovere le tracce",
+      "Updated": "Playlist aggiornata!",
+      "TrackMoveError": "Non riesco a spostare la traccia"
+    },
+    "RootDirs": {
+      "ErrorAdding": "Errore aggiungendo le cartelle radici",
+      "ErrorRemoving": "Errore rimuovendo le cartelle radici",
+      "ScanError": "Errore durante l'avviamento della scansione",
+      "FullScanStarted": "Scansione completa avviata",
+      "QuickScanStarted": "Scansione veloce avviata",
+      "Success": "Cartelle radici configurate"
+    }
+  },
+  "RightSidebar": {
+    "BackToQueue": "ritorna alla coda",
+    "NoQueueDescription": "Quando inizierai a riprodurre canzoni, queste appariranno qua.",
+    "NoQueueTitle": "Nessuna canzone in coda",
+    "NowPlaying": "Riproducendo",
+    "Shuffle": "Shuffle",
+    "SimilarTracks": "Tracce simili"
+  },
+  "Search": {
+    "BackToQueue": "Ritorna alla coda",
+    "GoToSearch": "Vai alla ricerca",
+    "NoResultsDescription": "Non riesco a trovare nessuna traccia con i parametri specificati.",
+    "NoResultsTitle": "Nessun risultato",
+    "NoTracksTitle": "nessuna traccia",
+    "SearchPlaceholder": "Scrivi per cercare",
+    "TopResult": "Miglior risultato",
+    "top": "Top",
+    "Era": "Epoca {era}",
+    "From": "da",
+    "composer": "Compositore",
+    "performer": "Interprete",
+    "work": "Opera",
+    "movement": "Movimento"
+  },
+  "SearchInput": {
+    "BackToQueue": "torna alla coda",
+    "GoToSearch": "vai alla ricerca"
+  },
+  "Settings": {
+    "About": {
+      "Developer": "Swing Music è un atto d'amore sviluppato su GitHub all'indirizzo {link}. Se questo software ti piace, una stellina sul progetto sarebbe molto apprezzata. Spero tu l'apprezzi tanto quanto mi son divertito a scriverla da zero. 😁🤗",
+      "GetInTouchDescription": "Se apprezzi il mio lavoro, e ti piacerebbe salutarmi, mi farebbe piacere un contatto (in inglese).",
+      "GetInTouchTitle": "Rimani in contatto",
+      "LicenseDesc": "Gestisci la tua chiave di licenza, la tua sottoscrizione e i tuoi dispositivi autorizzati.",
+      "LicenseDisplayName": "Licenza e sottoscrizione",
+      "LicenseTitle": "Licenza",
+      "LinksContribute": "Contribuisci",
+      "LinksDocs": "Docs",
+      "LinksGitHub": "Stellina su GitHub",
+      "LinksIssue": "Segnala un problema (in inglese)",
+      "LinksTitle": "Links",
+      "SendEmail": "Manda Email",
+      "Title": "Riguardo a"
+    },
+    "Accounts": {
+      "Desc": "Accedi alla app mobile usando un QR code",
+      "Title": "Accounts"
+    },
+    "AppWidth": {
+      "Extend": "Larghezza piena",
+      "ExtendDesc": "Permetti all'applicazione di estendersi per tutta la larghezza dello schermo"
+    },
+    "Audio": {
+      "CrossfadeDuration": {
+        "Description": "Durata in secondi del crossfade",
+        "Title": "Durata crossfade"
+      },
+      "LegacyStreaming": {
+        "Description": "Abilita se riscontro problemi durante lo streaming",
+        "Title": "Usa streaming legacy"
+      },
+      "Playback": "Riproduzione",
+      "PlaybackDesc": "Impostazioni riguado la riproduzione audio",
+      "StreamingQuality": {
+        "1024Flac": "Alta (1024kbps) (FLAC)",
+        "128": "128kbps",
+        "320": "320kbps",
+        "640Flac": "Media (640kbps) (FLAC)",
+        "96": "96kbps",
+        "Description": "Scegli la qualità audio durante lo streaming",
+        "Original": "Originale",
+        "Title": "Qualità streaming"
+      },
+      "Title": "Audio",
+      "UseCrossfade": {
+        "Description": "Riduci il volume dell'audio della traccia corrente in uscita mentre aumenti l'audio della canzone in ingresso",
+        "Title": "Abilita crossfade"
+      },
+      "UseSilence": {
+        "Description": "Salta automaticante il silenzio audio tra le tracce",
+        "Title": "Rimozione del silenzio tra le tracce"
+      },
+      "RemoteControl": {
+        "Description": "Controlla la riproduzione sugli altri tuoi dispositivi, e da essi",
+        "Title": "Controllo remoto"
+      }
+    },
+    "Backup": {
+      "BackupCount": "Hai {count} backup(s) nella tua cartella dei backup.",
+      "BackupSuccess": "Backup creato",
+      "CollectionCount": "{count} collezione | {count} collezioni",
+      "FavoriteCount": "{count} preferito | {count} preferiti",
+      "PlaylistCount": "{count} playlist | {count} playlists",
+      "RestoreAllButton": "Ripristina tutto",
+      "RestoreBackup": "Ripristina Backup",
+      "RestoreButton": "Ripristina",
+      "ScrobbleCount": "{count} scrobble | {count} scrobbles",
+      "ThankYouMessage": "Ti ringrazio per aver sponsorizzato Swing Music!",
+      "Title": "Backup"
+    },
+    "Cancel": "Annulla",
+    "ContextChildren": {
+      "ShowMode": "Mostra i menu del tasto destro su"
+    },
+    "Experimental": "sperimentale",
+    "General": {
+      "AlbumInfoSettingsDesc": "Impostazioni riguardo i dettagli degli albums",
+      "Language": {
+        "Title": "Lingua"
+      },
+      "Albums": {
+        "Classical": {
+          "Desc": "Abilita il supporto per la musica classica negli album",
+          "Title": "Abilita il supporto per la musica classica"
+        },
+        "AlbumAsSingles": {
+          "Description": "Richiedi che un album abbia almeno due tracce",
+          "Title": "Marca album con una sola traccia come singles"
+        },
+        "CleanTitles": {
+          "Description": "Rimuovi testo in parentesi dai titoli ed elaboralo separatamente, se possibile",
+          "Title": "Pulisci titoli album"
+        },
+        "MergeAlbum": {
+          "Description": "Tutte le versioni diverse dello stesso album verranno unite in un singolo album",
+          "Title": "Unisci versioni albums"
+        }
+      },
+      "ArtistSeparatorDesc": "Personalizza i separatori degli artisti",
+      "Artists": {
+        "ArticleAwareDesc": "Ignora articoli (p.e. The, A, An) nell'ordinamento del nome degli artisti",
+        "ArticleAwareTitle": "Ordinamento intelligente articoli",
+        "JumpToArtistDesc": "Cercando un artista si apre la sua pagina",
+        "JumpToArtistTitle": "Vai all'artista"
+      },
+      "ArtistsDesc": "Personalizza le impostazioni degli artisti",
+      "BackupMainDesc": "Esegui e ripristina il backup delle tue librerie",
+      "Backups": {
+        "AutomaticBackups": {
+          "Description": "Crea un backup automatico ogni 6 ore",
+          "Title": "Backup automatici"
+        },
+        "BackupNow": {
+          "Description": "Directory di backup: ~/swingmusic.backups",
+          "Title": "Esegui backup"
+        }
+      },
+      "CircularArtist": {
+        "Description": "Disabilita il layout a gradiente standard e usa invece una semplice immagine circolare",
+        "Title": "Intestazione della pagina dell'artista semplificata"
+      },
+      "FolderListMode": {
+        "Title": "Mostra cartelle in modalità lista"
+      },
+      "MainSettingsDescription": "Impostazioni riguardo varie parti dell'interfaccia utente.",
+      "NowPlaying": {
+        "DisableNPTitle": "Nascondi l'immagine dell'album dalla barra a sinistra",
+        "FavoriteInline": {
+          "Description": "Mostra il pulsante dei preferiti accanto alla durata della traccia",
+          "Title": "Mostra l'icona dei preferiti inline"
+        },
+        "HighlightFavorite": {
+          "Description": "Mostra sempre il pulsante dei preferiti sulle tracce preferite",
+          "Title": "Evidenzia tracce preferite"
+        },
+        "OnTabTitle": {
+          "Description": "Sostituisci le informazioni della pagina corrente con la canzone in riproduzione",
+          "Title": "Mostra la canzone in riproduzione attuale nel titolo della pagina"
+        }
+      },
+      "RootDirs": {
+        "EnablePeriodicScans": "Abilita scansioni periodiche",
+        "PeriodicScanInterval": "Intervallo della scansione periodica (in minuti)",
+        "ShowPlaylistInFolders": {
+          "Description": "Naviga playlists e preferiti nella visualizzazione a cartella (pensata per l'app mobile)",
+          "Title": "Mostra le playlists nella visualizzazione a cartella"
+        },
+        "UseWatchdog": "Controlla le cartelle radici per trovare nuova musica"
+      },
+      "Separators": {
+        "AddAnother": "Aggiungi un altro...",
+        "Description": "Questi saranno usati per separare gli artisti e artisti degli album",
+        "Hint": "Digita un separatore, poi premi {enter} o {comma} per aggiungerlo.",
+        "Locked": "Usato sempre come separatore",
+        "Title": "Separatori"
+      },
+      "Sidebar": {
+        "Description": "CTRL + B",
+        "Title": "Mostra/nascondi barra destra"
+      },
+      "TrackInfoSettingsDesc": "Impostazioni riguado i dettagli delle tracce",
+      "Tracks": {
+        "HideRemaster": {
+          "Description": "Rimuovi riferimenti riguardo eventuali remaster dai titoli delle canzoni ",
+          "Title": "Nascondi informazioni remaster"
+        },
+        "ProcessFeatArtists": {
+          "Description": "Rimuovi gli artisti in evidenza dai titoli e uniscili con gli altri artisti",
+          "Title": "Artisti in evidenza"
+        },
+        "RemoveProd": {
+          "Description": "Rimuovi 'prod.' dal titolo delle tracce",
+          "Title": "Nascondi 'prod.'"
+        }
+      },
+      "UseNoSidebarTitle": "Usa il layout senza barre laterali"
+    },
+    "License": {
+      "UnknownError": "Si è verificato un errore sconosciuto",
+      "ActivateLicense": "{action} licenza",
+      "Amount": "Quantità",
+      "AuthDevices": "Dispositivi autorizzati",
+      "AutoRenewOff": "Addebito auto off",
+      "CanceledAt": "Terminata ",
+      "CurrentlyUsed": "Istanze che utilizzano la tua chiave di licenza ({cur}/{tot} attivi)",
+      "Expires": "Scade",
+      "GithubSponsorTitle": "Benefit GitHub Sponsor",
+      "GithubSponsors": "Sponsors GitHub",
+      "LastActivity": "Ultima attività: {time}",
+      "LicenseKey": {
+        "AlreadyHave": "Hai già una chiave di licenza?",
+        "Info": "Informazioni chiave licenza",
+        "Paste": "Incolla la chiave di licenza qui:",
+        "Update": "Aggiorna la chiave di licenza:"
+      },
+      "LogInToGithub": "Accedi a GitHub",
+      "Manage": "Gestisci {lic} ↗",
+      "NewOrUpServerName": "{action} server:",
+      "NoActiveSub": "Nessun abbonamento attivo",
+      "NoActiveSubDesc": "Ottieni un abbonamento per sbloccare tutte le funzionalità premium.\n Usa il link qui sotto per sfogliare piani e vantaggi disponibili.",
+      "NoActivity": "Nessuna attività",
+      "NoGithubLogin": "Il premium di Swing Music è disponibile per tutti i donatori su Github Sponsor. Accedici per averne l'accesso.",
+      "RefreshStatus": "Aggiorna stato",
+      "Renewal": "Rinnova",
+      "Revoke": "Revoca",
+      "SaveChanges": "Salva modifiche",
+      "SponsorOnGithub": "Sponsorizza su GitHub ❤️",
+      "Sponsorship": "Sponsor",
+      "Status": "Stato",
+      "Subscription": "Abbonamento",
+      "ThanksCustName": "Ciao @{cust}! Hai accesso a Swing Music Premium.",
+      "ThanksWithHearts": "Grazie per il tuo supporto. ❤️❤️",
+      "Tier": "Livello",
+      "ViewPricing": "Mostra prezzi"
+    },
+    "List": {
+      "RootNotConfigured": "Cartella radice non impostata. Usa il pulsante \"Configure\" per impostarla"
+    },
+    "MasterFlag": {
+      "Show": "Flag master"
+    },
+    "NowPlaying": {
+      "AlbumArt": "Mostra l'immagine di copertina nella barra di sinistra",
+      "Description": "Impostazioni riguardo la canzone in riproduzione",
+      "Title": "In riproduzione"
+    },
+    "NumberInput": {
+      "InvalidNumber": "Numero non valido",
+      "UpdateFailed": "Aggiornamento fallito",
+      "Updated": "Aggiornato"
+    },
+    "Pairing": {
+      "Title": "Collega dispositivo"
+    },
+    "Plugins": {
+      "LastFM": {
+        "ApiKey": {
+          "Description": "invece di quella usata di default da Swing Music per autenticarsi a Last.fm",
+          "Title": "Usa key API personalizzata"
+        },
+        "ApiSecret": {
+          "Description": "invece di quella usata di default da Swing Music per firmare i tuoi invii scrobble",
+          "Title": "Usa segreto API personalizzato"
+        },
+        "Authorize": {
+          "Description": "Connetti il tuo account Last.fm a Swing Music ",
+          "Title": "Collega il tuo account"
+        },
+        "Description": "Condividi la tua musica su Last.fm",
+        "Title": "Last.fm"
+      },
+      "Lyrics": {
+        "AutoDownload": {
+          "Description": "Scarica automaticamente i testi mancanti quando apri la  pagina dei testi delle canzoni",
+          "Title": "Scarica automaticamente testi"
+        },
+        "OverrideLocal": {
+          "Description": "Scarica comunque i testi anche sono già presenti testi locali non sincronizzati alla musica",
+          "Title": "Ignora testi locali non sincronizzati"
+        },
+        "ToggleLyrics": {
+          "Title": "Abilita plugin"
+        },
+        "TrustCloud": {
+          "Desc": "Non mostrare testi non verificati",
+          "Title": "Mostra solo testi verificati"
+        }
+      },
+      "LyricsDescription": "Cerca e visualizza testi delle canzoni trovate su internet."
+    },
+    "Profile": {
+      "Desc": "Gestisci il tuo profilo e le informazioni di login",
+      "Title": "Profilo"
+    },
+    "RootDirs": {
+      "Change": "Cambia le tue cartelle radici",
+      "Current": "Cartelle radici attuali",
+      "Description": "Impostazioni riguardo le tue cartelle radici",
+      "Title": "Cartelle radici"
+    },
+    "Save": "Salva",
+    "ShowFolders": {
+      "As": "Mostra cartelle come"
+    },
+    "Sidebar": {
+      "UseSidebar": "Mostra la barra di destra"
+    }
+  },
+  "Stores": {
+    "Auth": {
+      "GuestUserAdded": "Utente ospite aggiunto con successo!",
+      "ProfileUpdated": "Profilo aggiornato con successo!",
+      "UserAddedSucc": "Utente aggiunto con successo!",
+      "UserDeleted": "Utente {user} cancellato con successo!"
+    },
+    "Player": {
+      "AutoplayBlockedError": "Tocca ovunque la pagina per riprovare (autoplay bloccato)",
+      "LoadErrorWithArg": "Non riesco a caricare: {queue}",
+      "PlayerErrorWithArg": "Errore player: {msg}"
+    },
+    "Queue": {
+      "AddedTrack": "Aggiunta una traccia alla coda"
+    },
+    "Tracklist": {
+      "AddTrackToQueue": "Aggiunta {n} traccia alla coda | Aggiunte {n} tracce alla coda"
+    }
+  },
+  "TrackItem": {
+    "AddToFavorites": "Aggiungi ai preferiti",
+    "RemoveFromFavorites": "Rimuovi dai preferiti",
+    "RemoveFromQueue": "Rimuovi dalla coda"
+  },
+  "UpNext": {
+    "NextUp": "La prossima",
+    "PlayNextSong": "riproduci prossima traccia"
+  },
+  "UpdatePlaylist": {
+    "ImagePosition": "Modifica posizione immagine • {pos} %",
+    "Name": "Nome playlist",
+    "SquareCover": "Rendi la copertina squadrata"
+  },
+  "UsePlayFrom": {
+    "AlbumTracksNotFound": "Tracce album non trovate",
+    "ArtistTracksNotFound": "Tracce artista non trovate",
+    "FolderTracksNotFound": "Tracce della cartella non trovate"
+  },
+  "Utils": {
+    "FormatTime": {
+      "Hour": "{hrs} ora | {hrs} ore",
+      "Minute": "{mnt} minuto | {mnt} minuti",
+      "Second": "{sec} secondo | {sec} secondi"
+    },
+    "PlayingFrom": {
+      "FavoriteTracks": "Tracce preferite",
+      "NoSource": "👻 Nessuna sorgente",
+      "SearchFrom": "Cerca per: \"{source}\"",
+      "YourLibrary": "La tua libreria"
+    }
+  },
+  "Views": {
+    "AlbumViews": {
+      "MoreFrom": "Altro da {art}",
+      "OtherVersions": "Altre edizioni",
+      "RelatedAlbums": "Albums correlati",
+      "Released": "Pubblicato il {date}"
+    },
+    "ArtistDiscography": {
+      "AllAlbums": "Tutti gli albums",
+      "Contributions": "Contribuzioni",
+      "NoContributions": "Nessun contributo",
+      "NoContributionsDesc": "Nessun {type} trovato per {artist}"
+    },
+    "FavCardScroller": {
+      "Desc": "Hai {nelem} {type} preferito | Hai {nelem} {type} preferiti",
+      "Title": "{item} preferiti"
+    },
+    "FavoriteTracks": {
+      "Description": "Hai {n_tr} canzone preferita | Hai {n_tr} canzoni preferite",
+      "ClassicalDescription": "Hai {n_tr} movimento preferito | Hai {n_tr} movimenti preferiti",
+      "Title": "Tracce preferite",
+      "ClassicalTitle": "Classica preferita"
+    },
+    "Favorites": {
+      "CountStats": "{tra} Tracce • {alb} Albums • {art} Artisti",
+      "Description": "Puoi aggiungere tracce, albums e artisti ai tuoi preferiti cliccando sull'icona a forma di cuoricino",
+      "NoFavoritesFound": "Nessun preferito trovato",
+      "Title": "Preferiti",
+      "AllTracks": "Tutto",
+      "Tracks": "Brani",
+      "Classical": "Classica",
+      "NoClassical": "Ancora nessun preferito di classica",
+      "NoClassicalDescription": "I movimenti che aggiungi ai preferiti appaiono qui",
+      "Works": "Opere",
+      "Work": "opera | opere",
+      "Composers": "Compositori",
+      "Composer": "compositore | compositori"
+    },
+    "FolderView": {
+      "FolderIsEmpty": "Cartella vuota",
+      "NoIndexedTracks": "La cartella che hai aperto non ha nessuna traccia indicizzata. Aggiungi canzoni a questa cartella e riprova",
+      "NoResultFound": "Nessun risultato trovato",
+      "NoTracksForQuery": "Nessuna cartella o traccia in questa specifica cartella corrisponde alla query: {query}"
+    },
+    "Header": {
+      "TotalAlbumAndArtists": "Hai {tot} {what} nella tua libreria"
+    },
+    "LyricView": {
+      "NoLyricsFoundFirst": "Non hai il testo",
+      "NoLyricsFoundSecond": "di questa canzone",
+      "SearchOnline": "Cerca online",
+      "Searching": "Cercando...",
+      "Unsynced": "non sincronizzata"
+    },
+    "MixLisView": {},
+    "MixListView": {
+      "MixesBasedOnListening": "{n} mixes • In base agli artisti che hai ascoltato ultimamente",
+      "OtherMixes": "Altri mixes di {type}",
+      "SavedMixes": "Mixes salvati",
+      "mixes": "mixes"
+    },
+    "MixView": {
+      "MixNotFound": "404: Mix non trovato"
+    },
+    "NotFound": {
+      "Error": "404! Pagina non trovata!"
+    },
+    "PlaylistList": {
+      "AllPlaylists": "Tutte le playlists",
+      "Description": "Hai {n} playlists nella tua libreria",
+      "MixesDescription": "Hai {n} mix salvati",
+      "NoItemDescription": "Puoi creare una playlist facendo click con il tasto destro su una traccia e selezionando l'opzione \"aggiungi a playlist\"",
+      "NoMixesFound": "Nessun mix trovato",
+      "NoPlaylistsFound": "Nessuna playlist trovata",
+      "OtherPlaylists": "Altre playlists",
+      "SavedMixes": "Mix salvati",
+      "SearchMixes": "Cerca mix",
+      "SearchPlaylist": "Cerca playlists",
+      "Title": "Playlists"
+    },
+    "PlaylistView": {
+      "AddMoreDesc": "Aggiungine altre facendo click con il tasto destro del mouse e seleziona \"aggiungi a playlist\"",
+      "NoTracks": "Nessuna traccia in questa playlist"
+    },
+    "SearchView": {
+      "NoResults": "Nessun risultato per {page}",
+      "NoResultsDesc": "I risultati compaiono qua",
+      "ResultsForQuery": "I risultati per {query} verranno mostrati qua",
+      "TypeToSearch": "Inizia a scrivere per cercare per {what}",
+      "TypeToSearchTracks": "Inizia a scrivere per cercare nelle tracce"
+    },
+    "Stats": {
+      "Description": "Le tue statistiche d'ascolto nell'ultima settimana",
+      "Title": "Statistiche"
+    },
+    "WorkView": {
+      "Movements": "{n} di {total} movimenti",
+      "OtherRecordings": "Altre registrazioni",
+      "MovementCount": "{n} movimento | {n} movimenti",
+      "Performers": "Interpreti",
+      "DedicatedTo": "Dedicato a {name}",
+      "Composed": "Composto",
+      "Published": "Pubblicato",
+      "Key": "Tonalità",
+      "Instrumentation": "Organico"
+    },
+    "Listening": {
+      "ArtistRank": "Posizione tra gli artisti",
+      "ComposerRank": "Posizione tra i compositori",
+      "AlbumRank": "Posizione tra gli album",
+      "OfArtists": "su {n} artista | su {n} artisti",
+      "OfComposers": "su {n} compositore | su {n} compositori",
+      "OfAlbums": "su {n} album | su {n} album",
+      "TimeListened": "Tempo di ascolto",
+      "AllTime": "da sempre",
+      "ListenedAllTime": "ascoltato in totale",
+      "PlayCount": "Riproduzioni",
+      "Plays": "{n} riproduzione | {n} riproduzioni",
+      "LastPlayed": "ultimo ascolto {ago}",
+      "NotPlayed": "non ancora ascoltato",
+      "MostPlayedAlbum": "Album più ascoltato",
+      "MostPlayedWork": "Opera più ascoltata",
+      "TopAlbum": "album più ascoltato ({time})",
+      "TopTrack": "brano più ascoltato ({time})",
+      "ShortTime": "{h} h {m} min",
+      "ShortMinutes": "{m} min"
+    },
+    "ComposerView": {
+      "Composer": "Compositore",
+      "WorksInLibrary": "{n} opera nella libreria | {n} opere nella libreria",
+      "AlbumCount": "{n} album | {n} album",
+      "PlayAll": "Riproduci tutto",
+      "ShuffleWorks": "Opere in ordine casuale",
+      "Works": "Opere",
+      "Movements": "Movimenti",
+      "All": "Tutto",
+      "Recordings": "{n} registrazione | {n} registrazioni",
+      "Albums": "Album",
+      "About": "Informazioni",
+      "ReadMore": "Leggi di più",
+      "ShowLess": "Mostra meno",
+      "SourceLabel": "Fonte:",
+      "Wikipedia": "Wikipedia",
+      "Interpreters": "Interpreti frequenti",
+      "WorkCount": "{n} opera | {n} opere",
+      "Performer": "Interprete",
+      "Shuffle": "Casuale",
+      "Repertoire": "Repertorio",
+      "With": "con {names}",
+      "ClassicalAlbums": "Album di musica classica",
+      "LiveAlbums": "Album dal vivo",
+      "Soundtracks": "Colonne sonore",
+      "Composers": "Compositori",
+      "PerformsWith": "Suona con"
+    },
+    "ClassicalHome": {
+      "Description": "Benvenuto nella tua libreria di musica classica",
+      "Title": "Classica",
+      "Albums": "{n} album | {n} album",
+      "Tracks": "{n} brano | {n} brani",
+      "Listened": "{time} di ascolto",
+      "ContinueListening": "Continua ad ascoltare",
+      "AlbumsTitle": "Album",
+      "RecentlyAdded": "Aggiunti di recente",
+      "FavoriteWorks": "Opere preferite",
+      "Composers": "Compositori",
+      "BrowseByEra": "Sfoglia per epoca",
+      "BrowseByInstrument": "Sfoglia per strumento",
+      "BrowseByType": "Sfoglia per tipo di opera",
+      "ReturnTo": "Opere da riprendere",
+      "Performers": "Interpreti",
+      "Plays": "{n} riproduzione | {n} riproduzioni",
+      "Today": "oggi"
+    }
+  },
+  "CommandPalette": {
+    "AlbumCount": "{n} album | {n} album",
+    "Albums": "Album",
+    "AlbumsBy": "Album · {name}",
+    "Artist": "Artista",
+    "Artists": "Artisti",
+    "Label": "Vai a un artista o un album",
+    "Loading": "Caricamento…",
+    "Move": "sposta",
+    "NoMatches": "Nessun risultato",
+    "Open": "apri",
+    "Or": "o",
+    "Placeholder": "Vai a un artista o un album",
+    "Play": "riproduci"
+  },
+  "EditArtist": {
+    "ApplyCrop": "Applica ritaglio",
+    "Back": "Indietro",
+    "Cancel": "Annulla",
+    "CropSubtitle": "Quadrato, 1:1",
+    "CropTitle": "Ritaglia immagine",
+    "DisplayName": "Nome visualizzato",
+    "DisplayNameHelp": "Mostrato solo nella pagina dell'artista. Lascia vuoto per usare quello predefinito.",
+    "DragToReposition": "Trascina per riposizionare",
+    "EditArtist": "Modifica artista",
+    "Save": "Salva",
+    "Title": "Modifica artista",
+    "Zoom": "Zoom"
+  },
+  "RemoteControl": {
+    "App": "Swing Music per {platform}",
+    "Connecting": "Connessione…",
+    "Controlling": "In riproduzione da",
+    "Devices": "Dispositivi",
+    "Disconnect": "Disconnetti",
+    "DisconnectedHelp": "Questo browser riproduce per conto suo. Gli altri tuoi dispositivi non possono vederlo né controllarlo.",
+    "DisconnectedTitle": "DISCONNESSO",
+    "Idle": "Inattivo",
+    "NoOtherDevices": "Nessun altro dispositivo",
+    "NoOtherDevicesHelp": "Apri Swing Music sugli altri tuoi dispositivi e accedi con lo stesso account che usi qui.",
+    "OtherDevices": "Altri dispositivi",
+    "NotConnected": "Non connesso",
+    "PlayingOn": "In riproduzione su",
+    "Reconnect": "Riconnetti",
+    "ThisBrowser": "Questo browser"
+  },
+  "ImagePicker": {
+    "Change": "Cambia",
+    "NewImage": "Nuova immagine",
+    "CurrentImage": "Immagine attuale",
+    "Unsaved": "Non salvato",
+    "Upload": "Carica",
+    "Crop": "Ritaglia",
+    "DropTitle": "Rilascia per usarla come immagine dell'artista",
+    "DropSubtitle": "Poi la ritaglierai in un quadrato",
+    "Help": "Trascina o incolla un'immagine in qualsiasi punto di questa finestra."
+  },
+  "EditableImage": {
+    "PasteTarget": "Incolla un'immagine per sostituire quella dell'artista"
+  },
+  "YMNav": {
+    "Brand": "Swing Music",
+    "Home": "Home",
+    "Search": "Search",
+    "Tracks": "My tracks",
+    "Albums": "Albums",
+    "Artists": "Artists",
+    "Playlists": "Playlists",
+    "Downloads": "Downloads",
+    "NowPlaying": "Now playing",
+    "Scan": "Scan library",
+    "Scanning": "Scanning...",
+    "ScanStarted": "Library scan started",
+    "ScanFailed": "Could not start the scan",
+    "Settings": "Settings",
+    "Menu": "Menu",
+    "SearchPlaceholder": "Tracks, albums, artists"
+  },
+  "YMHome": {
+    "Subtitle": "Your music, your mixes, your mood",
+    "MyMix": "My mix",
+    "FilterAll": "For me",
+    "FilterEnergetic": "Energetic",
+    "FilterCalm": "Calm",
+    "RecentlyPlayed": "Recently played",
+    "RecentlyAdded": "Recently added",
+    "ForYou": "For you",
+    "GoodNight": "Good night, {name}",
+    "GoodMorning": "Good morning, {name}",
+    "GoodDay": "Good day, {name}",
+    "GoodEvening": "Good evening, {name}"
+  },
+  "YMTile": {
+    "Play": "Play",
+    "Pause": "Pause",
+    "AddToQueue": "Add to queue"
+  },
+  "YMTrack": {
+    "Like": "Like"
+  },
+  "YMPlayer": {
+    "NothingPlaying": "Nothing playing",
+    "Play": "Play",
+    "Pause": "Pause",
+    "Next": "Next",
+    "Previous": "Previous",
+    "Shuffle": "Shuffle",
+    "Queue": "Queue",
+    "Lyrics": "Lyrics",
+    "Volume": "Volume"
+  },
+  "YMNowPlaying": {
+    "Close": "Close",
+    "LoadingLyrics": "Loading lyrics...",
+    "NoLyrics": "No lyrics for this track"
+  },
+  "YMQueue": {
+    "Title": "Queue",
+    "Empty": "The queue is empty",
+    "Close": "Close",
+    "Remove": "Remove",
+    "Clear": "Clear queue"
+  },
+  "YMLibrary": {
+    "MyTracks": "My tracks",
+    "Albums": "Albums",
+    "Artists": "Artists",
+    "Subtitle": "Everything in your library",
+    "Shuffle": "Shuffle",
+    "More": "Show more",
+    "Empty": "Nothing here yet",
+    "AlbumsCount": "{n} albums"
+  },
+  "YMDownloads": {
+    "Title": "Downloads",
+    "Subtitle": "Paste a SoundCloud or Yandex Music link: a track, an album or a playlist. Duplicates are skipped, tags, covers and lyrics are filled in.",
+    "Placeholder": "https://music.yandex.ru/album/... or https://soundcloud.com/...",
+    "Download": "Download",
+    "Submitting": "Sending...",
+    "History": "Recent jobs",
+    "Empty": "No downloads yet",
+    "SubmitError": "Could not start the download",
+    "States": {
+      "queued": "queued",
+      "resolving": "resolving",
+      "downloading": "downloading",
+      "finished": "done",
+      "error": "error"
+    }
+  }
+}

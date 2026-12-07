@@ -1,0 +1,1144 @@
+{
+  "Accounts": {
+    "Admin": "管理员",
+    "AdminDesc": "可以执行任何操作",
+    "AllUsers": "所有用户",
+    "EnableGuestAccess": "启用访客访问",
+    "EnableGuestAccessDesc": "允许用户无需账户即可访问本站",
+    "NewUser": "新用户",
+    "NoSelfDelete": "抱歉！你不能删除自己",
+    "ShowUsersOnLogin": "登录时显示用户",
+    "ShowUsersOnLoginDesc": "登录时显示服务器上的用户列表"
+  },
+  "AlbumView": {
+    "AlbumBy": "",
+    "DiskNumber": "第 {num} 张碟",
+    "GenreBanner": {
+      "GenreDoesNotExist": "无流派",
+      "GenreExists": "流派"
+    },
+    "PlayDisc": "播放此碟",
+    "TrackCount": "首曲目"
+  },
+  "ArtistCard": {
+    "TrackCount": "{count} 首曲目"
+  },
+  "ArtistView": {
+    "LoadMore": "加载更多",
+    "NoTracks": "没有曲目",
+    "RepeatOptions": {
+      "All": "全部重复",
+      "None": "不重复",
+      "One": "单曲重复"
+    },
+    "Title": "艺术家"
+  },
+  "AuthLogin": {
+    "Back": "返回",
+    "BackToSelection": "返回选择",
+    "ContinueAsGuest": "或以访客身份继续",
+    "EnterPassword": "输入密码",
+    "EnterUsername": "输入用户名",
+    "WelcomeBack": "欢迎回来"
+  },
+  "BottomBar": {
+    "Favorite": "收藏",
+    "GoToNowPlaying": "前往正在播放",
+    "PlaceholderArtist": "欢迎使用 Swing Music",
+    "PlaceholderTitle": "你好",
+    "RepeatOptions": {
+      "All": "全部重复",
+      "None": "不重复",
+      "One": "单曲重复"
+    },
+    "Shuffle": "随机播放",
+    "VolumeLabel": "音量 {percent}%"
+  },
+  "Bubbles": {
+    "DropHere": "将曲目拖放到此处"
+  },
+  "CardList": {
+    "SortBy": "排序方式",
+    "SortByOptions": {
+      "AlbumArtists": "艺术家",
+      "CreatedDate": "添加日期",
+      "Date": "发行年份",
+      "Duration": "时长",
+      "LastPlayed": "最近播放",
+      "Name": "名称",
+      "NoOfAlbums": "专辑数",
+      "PlayCount": "播放次数",
+      "PlayDuration": "播放时长",
+      "Title": "标题",
+      "TrackCount": "曲目数"
+    }
+  },
+  "ChartItem": {
+    "ArtistPlays": "曲目播放 {count} 次"
+  },
+  "ChartItemGroup": {
+    "FetchingData": "正在获取数据...",
+    "NoDataFound": "此时间段内没有{per}数据"
+  },
+  "Charts": {
+    "ChartsDescription": "你最常听的艺术家、专辑和曲目",
+    "ChartsTitle": "排行"
+  },
+  "Common": {
+    "Activate": "激活",
+    "Album": "专辑",
+    "AlbumArtist": "专辑艺术家",
+    "All": "全部",
+    "AppTitle": "Swing Music",
+    "Appearance": "外观",
+    "Appearances": "参与作品",
+    "Artist": "艺术家",
+    "Ascending": "升序",
+    "Autodetect": "自动检测",
+    "Backup": "备份",
+    "Bitrate": "比特率",
+    "BuiltBy": "由 @cwilvx 构建 ↗",
+    "Change": "修改",
+    "Compilations": "合辑",
+    "Configure": "配置",
+    "ConfirmPass": "确认密码",
+    "Connect": "连接",
+    "Continue": "继续",
+    "Create": "创建",
+    "CreateAccount": "创建账户",
+    "DateAdded": "添加日期",
+    "Default": "默认",
+    "Delete": "删除",
+    "Descending": "降序",
+    "Details": "详情",
+    "Disc": "碟",
+    "Discography": "{artist} 的作品集",
+    "Disconnect": "断开连接",
+    "Duration": "时长",
+    "FileName": "文件名",
+    "Finish": "完成",
+    "Folders": "文件夹",
+    "FullScan": "完整扫描",
+    "HiSpace": "你好 ",
+    "Image": "图片",
+    "LastPlayed": "最近播放",
+    "Library": "媒体库",
+    "LogIn": "登录",
+    "LogOut": "退出登录",
+    "Lyrics": "歌词",
+    "Modify": "修改",
+    "New": "新建",
+    "NoResults": "没有结果",
+    "NoSearchResults": "找不到与你的搜索匹配的结果。",
+    "NoTrackResults": "没有曲目结果",
+    "NoTracks": "没有曲目",
+    "NotificationError": "发生错误！",
+    "NotificationErrorWithArg": "失败：{error}",
+    "NotificationFunnyError": "发生了一些奇怪的事情！",
+    "NowPlaying": "正在播放",
+    "Other": "其他",
+    "Password": "密码",
+    "Periods": {
+      "AllTime": "全部时间",
+      "Month": "个月",
+      "MonthShort": "月",
+      "OnceShort": "一次",
+      "Week": "周",
+      "Year": "年",
+      "YearShort": "年"
+    },
+    "Pinned": "已置顶",
+    "Play": "播放",
+    "PlayCount": "播放次数",
+    "PlayDuration": "播放时长",
+    "Playlist": "播放列表",
+    "Playlists": "播放列表",
+    "Plugins": "插件",
+    "Recents": "最近",
+    "ReleaseDate": "发行日期",
+    "Saving": "保存中",
+    "Search": "搜索",
+    "SearchResults": "搜索结果",
+    "SeeAll": "查看全部",
+    "Settings": "设置",
+    "SimilarArtists": "相似艺术家",
+    "Singles": "EP 和单曲",
+    "SwingMusic": "Swing Music",
+    "Title": "标题",
+    "TopResult": "最佳结果",
+    "Track": "曲目",
+    "TrackCount": "{count} 首曲目",
+    "Unknown": "未知",
+    "Update": "更新",
+    "Username": "用户名",
+    "added": "已添加",
+    "album": "专辑",
+    "artist": "艺术家",
+    "experimental": "实验性",
+    "mix": "混音集",
+    "beta": "beta",
+    "new": "新",
+    "premium": "需要高级版",
+    "removed": "已移除",
+    "selected": "已选择",
+    "top": "热门",
+    "track": "曲目",
+    "update": "更新",
+    "upload": "上传"
+  },
+  "ConfirmModal": {
+    "Cancel": "取消",
+    "Delete": "删除"
+  },
+  "Content": {
+    "SettingsDesc": "自定义你的设置和偏好"
+  },
+  "CollectionView": {
+    "Kicker": "合集",
+    "Edit": "编辑",
+    "AlbumCount": "{n} 张专辑",
+    "ArtistCount": "{n} 位艺术家"
+  },
+  "CrudPage": {
+    "UseGrid": "使用项目拼图",
+    "CollectionName": "合集名称",
+    "CollectionTitle": " 合集",
+    "Create": "创建",
+    "CreateNotification": "已创建新合集",
+    "DeleteButton": "是的，删除",
+    "DeleteDescription": "确定要删除此合集吗？",
+    "DeleteNotification": "合集已删除",
+    "DeleteTitle": "删除",
+    "Description": "描述",
+    "NewTitle": "新建",
+    "Update": "更新",
+    "UpdateNotification": "合集已更新",
+    "UpdateTitle": "更新"
+  },
+  "DropDown": {
+    "SortByUppercase": "按 {title} {order} 排序"
+  },
+  "Favorites": {
+    "Album": "专辑"
+  },
+  "FavoritesCard": {
+    "FavoriteTracks": "收藏的曲目",
+    "PlaylistUpper": "播放列表"
+  },
+  "FolderView": {
+    "FileCount": "个文件"
+  },
+  "HomeView": {
+    "Browse": {
+      "BrowseList": {
+        "Albums": "专辑",
+        "Artists": "艺术家",
+        "FavAlbums": "收藏的专辑",
+        "FavArtists": "收藏的艺术家",
+        "FavTracks": "收藏的曲目",
+        "Favorites": "收藏",
+        "Folders": "文件夹",
+        "Playlists": "播放列表",
+        "Stats": "统计"
+      },
+      "Title": "浏览媒体库"
+    },
+    "Greetings": {
+      "afternoon": "下午好，{name}",
+      "dawn": "早起的鸟儿，你好",
+      "evening": "晚上好，{name}",
+      "midnight": "夜猫子，你好",
+      "morning": "早上好，{name}"
+    },
+    "Title": "主页",
+    "ViewHistory": "查看历史",
+    "title": "主页"
+  },
+  "ImageLoader": {
+    "NextPanel": "下一张封面",
+    "PrevPanel": "上一张封面"
+  },
+  "Languages": {
+    "en_US": "English",
+    "it_IT": "Italiano",
+    "ko": "한국어",
+    "zh_CN": "中文（简体）"
+  },
+  "LeftSidebar": {
+    "FileTypeBitrate": "文件类型 • 比特率",
+    "NavItems": {
+      "Favorites": "收藏",
+      "Folder": "文件夹",
+      "Home": "主页",
+      "Playlists": "播放列表",
+      "Search": "搜索",
+      "Settings": "设置",
+      "Classical": "古典"
+    }
+  },
+  "MasterFlag": {
+    "MasterAudioBitrate": "母带音频比特率 - {bitrate} Kbps"
+  },
+  "Menus": {
+    "Artist": {
+      "PlayNext": "下一首播放",
+      "ThisIsPlaylist": "这就是 {artist}"
+    },
+    "Common": {
+      "AddToCollection": "添加到合集",
+      "AddToPlaylist": "添加到播放列表",
+      "AddToQueue": "添加到队列",
+      "PlayNext": "下一首播放",
+      "RemoveFromCollection": "移除项目",
+      "RemoveFromPlaylist": "从播放列表移除",
+      "RemoveFromQueue": "从队列移除"
+    },
+    "PlayList": {
+      "RemoveFromPlaylist": "从播放列表移除"
+    },
+    "Queue": {
+      "AddQueueToPlaylist": "将队列添加到播放列表",
+      "ArtistName": "这就是 {hash}",
+      "ClearQueue": "清空队列",
+      "FavoritesName": "收藏",
+      "PlaylistName": "{name} 2.0",
+      "SearchName": "“{query}”的搜索结果"
+    },
+    "Track": {
+      "DeleteTrack": "删除曲目",
+      "GoToAlbum": "前往专辑",
+      "GoToArtist": "前往艺术家",
+      "GoToFolder": "前往文件夹",
+      "OpenInFiles": "在文件中打开"
+    },
+    "Utils": {
+      "NewCollection": "新建合集",
+      "NewPlaylist": "新建播放列表",
+      "SearchOn": "搜索于"
+    }
+  },
+  "Mixes": {
+    "Radio": "电台",
+    "RadioName": "{title} 电台",
+    "SaveMix": "保存混音集",
+    "SavedMix": "已保存的混音集",
+    "TypeLabel": "{type}混音集",
+    "Types": {
+      "artist": "艺术家",
+      "track": "曲目"
+    },
+    "track": "曲目"
+  },
+  "Modal": {
+    "DeletePlaylist": "确定要永久删除此播放列表吗？",
+    "UpdatePlaylist": "更新播放列表"
+  },
+  "Nav": {
+    "ResetClient": "重置客户端"
+  },
+  "NavTitles": {
+    "ArtistTracks": "艺术家曲目",
+    "NowPlaying": "正在播放",
+    "Settings": "设置"
+  },
+  "NewPlaylist": {
+    "CreateButton": "创建",
+    "NameNotEmpty": "播放列表名称不能为空",
+    "NamePlaceholder": "输入名称...",
+    "PlaylistName": "播放列表名称",
+    "Title": "新建播放列表"
+  },
+  "NowPlaying": {
+    "GoToAlbum": "前往专辑",
+    "GoToPlaySource": "前往播放来源",
+    "Queue": "队列",
+    "UpNext": "接下来"
+  },
+  "Onboarding": {
+    "CreateAccountDesc": "此账户将用于管理你的服务器。",
+    "CreateAccountTitle": "创建账户",
+    "ErrorPassDoNotMatch": "两次输入的密码不一致",
+    "ErrorPassTooShort": "密码至少需要 8 个字符",
+    "FilePicker": {
+      "Help": "使用 (⌘/Ctrl 或 Shift) + 点击可选择多个文件夹",
+      "Selected": "已选择 {sel} 项",
+      "ThisFolderHelp": ". (此文件夹)"
+    },
+    "Finish": {
+      "ConfirmButton": "点击下方按钮进入你的媒体库。",
+      "Processing": "Swing Music 正在扫描你的音乐文件夹，请稍候...",
+      "TitleAlmostDone": "快完成了！",
+      "TitleDone": "一切就绪！🎉"
+    },
+    "RootDirs": {
+      "AddFolders": "添加文件夹",
+      "ErrorSelectRootFolder": "请选择一个根目录",
+      "FolderSelected": "已选择 {n} 个文件夹",
+      "FolderSelectedDesc": "选择要扫描音乐的文件夹",
+      "HomeDir": "主目录",
+      "HomeDirDesc": "扫描以下位置的所有文件夹：",
+      "SpecificFolder": "指定目录",
+      "Title": "配置音乐文件夹",
+      "TitleDesc": "你希望 Swing Music 在哪里查找音乐？"
+    },
+    "Welcome": {
+      "GetStarted": "开始使用",
+      "Tagline": "点击下方按钮创建你的账户",
+      "Title": "欢迎使用"
+    }
+  },
+  "Pairing": {
+    "ErrorPairingCode": "获取配对码时出错。错误代码：{res}",
+    "ScanQRCode": "在 Swing Music 应用中扫描二维码以与此服务器配对。"
+  },
+  "PlaylistView": {
+    "AllTracks": "所有曲目",
+    "Edit": "编辑",
+    "LastUpdated": "最后更新于 {date}"
+  },
+  "Profile": {
+    "AddUser": "添加用户",
+    "ChangeImage": "更换头像",
+    "ConfirmPassword": "确认密码",
+    "HiUser": "你好，{user}",
+    "ImageTooLarge": "图片不能超过 5MB",
+    "LangNotCurrentlySupported": "暂不支持该语言",
+    "PasswordAction": "{action}密码",
+    "PasswordMismatch": "两次输入的密码不一致",
+    "RemoveImage": "移除头像",
+    "SelectLanguage": "输入首选语言",
+    "Username": "用户名"
+  },
+  "ProfileDropdown": {
+    "HiUser": "你好，{user}",
+    "QuickScan": "快速扫描"
+  },
+  "Requests": {
+    "Album": {
+      "AlbumNotCreatedYet": "专辑尚未创建！"
+    },
+    "Artists": {
+      "ArtistNotFound": "未找到艺术家"
+    },
+    "Collections": {
+      "AddOrRemCollSuccess": "{payload} {command}页面",
+      "CollectionAlreadyPresent": "{payload} 已在合集中"
+    },
+    "Playlists": {
+      "AddedToPlaylist": "已添加到 {name}",
+      "AlreadyExists": "该播放列表已存在",
+      "BannerImageRemoved": "横幅图片已移除",
+      "BannerImageRemovedError": "无法移除横幅图片",
+      "CreatedSuccesfully": "播放列表创建成功！",
+      "Deleted": "播放列表已删除",
+      "ErrUnsupportedImage": "失败：不支持的图片",
+      "NotFound": "未找到播放列表",
+      "TrackAlreadyPresent": "曲目已在播放列表中",
+      "TrackRemoved": "曲目已移除",
+      "TrackRemovedError": "无法移除曲目",
+      "Updated": "播放列表已更新！",
+      "TrackMoveError": "无法移动曲目"
+    },
+    "RootDirs": {
+      "ErrorAdding": "添加根目录时出错",
+      "ErrorRemoving": "移除根目录时出错",
+      "FullScanStarted": "完整扫描已开始",
+      "QuickScanStarted": "快速扫描已开始",
+      "ScanError": "启动扫描时出错",
+      "Success": "根目录已配置"
+    }
+  },
+  "RightSidebar": {
+    "BackToQueue": "返回队列",
+    "NoQueueDescription": "开始播放歌曲后，它们会显示在这里。",
+    "NoQueueTitle": "队列中没有歌曲",
+    "NowPlaying": "正在播放",
+    "Shuffle": "随机播放",
+    "SimilarTracks": "相似曲目"
+  },
+  "Search": {
+    "BackToQueue": "返回队列",
+    "GoToSearch": "前往搜索",
+    "NoResultsDescription": "找不到与你的搜索匹配的结果。",
+    "NoResultsTitle": "没有结果",
+    "NoTracksTitle": "没有曲目",
+    "SearchPlaceholder": "输入以搜索",
+    "TopResult": "最佳结果",
+    "top": "热门",
+    "Era": "{era}时期",
+    "From": "出自",
+    "composer": "作曲家",
+    "performer": "演奏者",
+    "work": "作品",
+    "movement": "乐章"
+  },
+  "SearchInput": {
+    "BackToQueue": "返回队列",
+    "GoToSearch": "前往搜索"
+  },
+  "Settings": {
+    "About": {
+      "Developer": "Swing Music 是 {link} 在 GitHub 上用心开发的作品。如果你喜欢这款软件，欢迎在 GitHub 上点个星。希望你使用它时和我开发它时一样开心。😁🤗",
+      "GetInTouchDescription": "如果你喜欢我的作品并想打个招呼，我很乐意听到你的声音。",
+      "GetInTouchTitle": "联系我们",
+      "LicenseDesc": "管理你的许可证密钥、订阅和已授权设备",
+      "LicenseDisplayName": "许可证与订阅",
+      "LicenseTitle": "许可证",
+      "LinksContribute": "参与贡献",
+      "LinksDocs": "文档",
+      "LinksGitHub": "在 GitHub 上点星",
+      "LinksIssue": "报告问题",
+      "LinksTitle": "链接",
+      "SendEmail": "发送邮件",
+      "Title": "关于"
+    },
+    "Accounts": {
+      "Desc": "使用二维码登录移动客户端",
+      "Title": "账户"
+    },
+    "AppWidth": {
+      "Extend": "全宽",
+      "ExtendDesc": "扩展应用以使用全部可用屏幕宽度"
+    },
+    "Audio": {
+      "CrossfadeDuration": {
+        "Description": "交叉淡入淡出的时长（秒）",
+        "Title": "交叉淡入淡出时长"
+      },
+      "LegacyStreaming": {
+        "Description": "如果播放出现问题请启用",
+        "Title": "使用旧版流媒体"
+      },
+      "Playback": "播放",
+      "PlaybackDesc": "与音频播放相关的设置",
+      "StreamingQuality": {
+        "1024Flac": "高 (1024kbps) (FLAC)",
+        "128": "128kbps",
+        "320": "320kbps",
+        "640Flac": "中 (640kbps) (FLAC)",
+        "96": "96kbps",
+        "Description": "选择音乐的流媒体质量",
+        "Original": "原始",
+        "Title": "流媒体质量"
+      },
+      "Title": "音频",
+      "UseCrossfade": {
+        "Description": "当前曲目淡出的同时下一曲目淡入",
+        "Title": "启用交叉淡入淡出"
+      },
+      "UseSilence": {
+        "Description": "自动跳过曲目之间的静音",
+        "Title": "移除静音填充"
+      },
+      "RemoteControl": {
+        "Description": "在其他设备上控制播放，也可由它们控制",
+        "Title": "远程控制"
+      }
+    },
+    "Backup": {
+      "BackupCount": "你的备份目录中有 {count} 个备份。",
+      "BackupSuccess": "备份已创建",
+      "CollectionCount": "{count} 个合集",
+      "FavoriteCount": "{count} 个收藏",
+      "PlaylistCount": "{count} 个播放列表",
+      "RestoreAllButton": "全部恢复",
+      "RestoreBackup": "恢复备份",
+      "RestoreButton": "恢复",
+      "ScrobbleCount": "{count} 条 scrobble 记录",
+      "ThankYouMessage": "感谢你赞助 Swing Music！",
+      "Title": "备份"
+    },
+    "Cancel": "取消",
+    "ContextChildren": {
+      "ShowMode": "右键菜单子菜单的显示方式"
+    },
+    "Experimental": "实验性",
+    "General": {
+      "AlbumInfoSettingsDesc": "与专辑信息相关的设置",
+      "Albums": {
+        "AlbumAsSingles": {
+          "Description": "要求专辑至少包含两首曲目",
+          "Title": "将只有一首曲目的专辑标记为单曲"
+        },
+        "Classical": {
+          "Desc": "为专辑启用古典音乐支持",
+          "Title": "启用古典音乐支持"
+        },
+        "CleanTitles": {
+          "Description": "移除标题中括号内的文字，并尽可能单独处理",
+          "Title": "清理专辑标题"
+        },
+        "MergeAlbum": {
+          "Description": "同一专辑的所有版本将合并为一张专辑",
+          "Title": "合并专辑版本"
+        }
+      },
+      "ArtistSeparatorDesc": "自定义艺术家分隔符",
+      "Artists": {
+        "ArticleAwareDesc": "排序艺术家名称时忽略冠词（如 The、A、An）",
+        "ArticleAwareTitle": "忽略冠词排序",
+        "JumpToArtistDesc": "搜索艺术家时直接打开其艺术家页面",
+        "JumpToArtistTitle": "跳转到艺术家"
+      },
+      "ArtistsDesc": "自定义艺术家设置",
+      "BackupMainDesc": "备份和恢复你的媒体库数据",
+      "Backups": {
+        "AutomaticBackups": {
+          "Description": "每 6 小时自动备份你的数据",
+          "Title": "自动备份"
+        },
+        "BackupNow": {
+          "Description": "备份目录：~/swingmusic.backups",
+          "Title": "立即备份"
+        }
+      },
+      "CircularArtist": {
+        "Description": "禁用默认渐变布局，改用简单的圆形图片",
+        "Title": "简洁的艺术家页面头部"
+      },
+      "FolderListMode": {
+        "Title": "以列表模式显示文件夹"
+      },
+      "Language": {
+        "Title": "语言"
+      },
+      "MainSettingsDescription": "用户界面各部分的设置。",
+      "NowPlaying": {
+        "DisableNPTitle": "在左侧边栏隐藏专辑封面",
+        "FavoriteInline": {
+          "Description": "在曲目时长旁显示收藏按钮",
+          "Title": "显示内联收藏图标"
+        },
+        "HighlightFavorite": {
+          "Description": "对已收藏的曲目始终显示收藏按钮",
+          "Title": "高亮收藏的曲目"
+        },
+        "OnTabTitle": {
+          "Description": "用正在播放的曲目信息替换当前页面信息",
+          "Title": "在标签页标题显示正在播放的曲目"
+        }
+      },
+      "RootDirs": {
+        "EnablePeriodicScans": "启用定期扫描",
+        "PeriodicScanInterval": "定期扫描间隔（分钟）",
+        "ShowPlaylistInFolders": {
+          "Description": "在文件夹页面浏览播放列表和收藏（适用于移动应用）",
+          "Title": "在文件夹视图中显示播放列表"
+        },
+        "UseWatchdog": "监视根目录中的新音乐"
+      },
+      "Separators": {
+        "AddAnother": "添加另一个...",
+        "Description": "用于分隔艺术家和专辑艺术家",
+        "Hint": "输入分隔符，然后按 {enter} 或 {comma} 添加。",
+        "Locked": "始终用作分隔符",
+        "Title": "分隔符"
+      },
+      "Sidebar": {
+        "Description": "CTRL + B",
+        "Title": "切换右侧边栏"
+      },
+      "TrackInfoSettingsDesc": "与曲目信息相关的设置",
+      "Tracks": {
+        "HideRemaster": {
+          "Description": "尽可能从曲目标题中移除重制信息",
+          "Title": "隐藏重制信息"
+        },
+        "ProcessFeatArtists": {
+          "Description": "从标题中移除客串艺术家并与其他艺术家合并",
+          "Title": "客串艺术家"
+        },
+        "RemoveProd": {
+          "Description": "从曲目标题中移除“prod.”",
+          "Title": "隐藏“prod.”"
+        }
+      },
+      "UseNoSidebarTitle": "使用无侧边栏布局"
+    },
+    "License": {
+      "ActivateLicense": "{action}许可证",
+      "Amount": "金额",
+      "AuthDevices": "已授权设备",
+      "AutoRenewOff": "自动续订已关闭",
+      "CanceledAt": "已取消 ",
+      "CurrentlyUsed": "当前正在使用你的许可证密钥的实例（{cur}/{tot} 个活跃）",
+      "Expires": "到期",
+      "GithubSponsorTitle": "GitHub 赞助者权益",
+      "GithubSponsors": "GitHub 赞助者",
+      "LastActivity": "最近活动：{time}",
+      "LicenseKey": {
+        "AlreadyHave": "已经有许可证密钥？",
+        "Info": "许可证密钥信息",
+        "Paste": "在此粘贴你的许可证密钥：",
+        "Update": "更新你的许可证密钥："
+      },
+      "LogInToGithub": "使用 GitHub 登录",
+      "Manage": "管理{lic} ↗",
+      "NewOrUpServerName": "{action}服务器名称：",
+      "NoActiveSub": "没有有效订阅",
+      "NoActiveSubDesc": "订阅以解锁所有高级功能。\n 使用下方链接浏览可用方案和权益。",
+      "NoActivity": "没有活动",
+      "NoGithubLogin": "Swing Music 高级版对所有 GitHub 赞助者开放。使用 GitHub 登录即可获取。",
+      "RefreshStatus": "刷新状态",
+      "Renewal": "续订",
+      "Revoke": "撤销",
+      "SaveChanges": "保存更改",
+      "SponsorOnGithub": "在 GitHub 上赞助 ❤️",
+      "Sponsorship": "赞助",
+      "Status": "状态",
+      "Subscription": "订阅",
+      "ThanksCustName": "你好 @{cust}！你已可以使用 Swing Music 高级版。",
+      "ThanksWithHearts": "感谢你的支持。❤️❤️",
+      "Tier": "等级",
+      "UnknownError": "发生未知错误",
+      "ViewPricing": "查看价格"
+    },
+    "List": {
+      "RootNotConfigured": "尚未配置根目录。请使用上方的“配置”按钮进行配置"
+    },
+    "MasterFlag": {
+      "Show": "母带标识"
+    },
+    "NowPlaying": {
+      "AlbumArt": "在左侧边栏显示专辑封面",
+      "Description": "与当前歌曲相关的设置",
+      "Title": "正在播放"
+    },
+    "NumberInput": {
+      "InvalidNumber": "无效的数字",
+      "UpdateFailed": "更新失败",
+      "Updated": "已更新"
+    },
+    "Pairing": {
+      "Title": "配对设备"
+    },
+    "Plugins": {
+      "LastFM": {
+        "ApiKey": {
+          "Description": "用于替代 Swing Music 默认值向 Last.fm 进行身份验证",
+          "Title": "使用自定义 API 密钥"
+        },
+        "ApiSecret": {
+          "Description": "用于替代 Swing Music 默认值为你的 scrobble 提交签名",
+          "Title": "使用自定义 API Secret"
+        },
+        "Authorize": {
+          "Description": "允许 Swing Music 访问你的 Last.fm 账户",
+          "Title": "连接你的账户"
+        },
+        "Description": "将你的音乐 scrobble 到 Last.fm",
+        "Title": "Last.fm"
+      },
+      "Lyrics": {
+        "AutoDownload": {
+          "Description": "在歌词页面时自动下载缺失的歌词",
+          "Title": "自动下载歌词"
+        },
+        "OverrideLocal": {
+          "Description": "即使本地有未同步的歌词也自动下载歌词",
+          "Title": "覆盖未同步的歌词"
+        },
+        "ToggleLyrics": {
+          "Title": "启用插件"
+        },
+        "TrustCloud": {
+          "Desc": "不显示未经验证的歌词",
+          "Title": "仅显示已验证的歌词"
+        }
+      },
+      "LyricsDescription": "从互联网查找并显示歌词。"
+    },
+    "Profile": {
+      "Desc": "管理你的个人资料和登录信息",
+      "Title": "个人资料"
+    },
+    "RootDirs": {
+      "Change": "更改你的根目录",
+      "Current": "当前根目录",
+      "Description": "与根目录相关的设置",
+      "Title": "根目录"
+    },
+    "Save": "保存",
+    "ShowFolders": {
+      "As": "文件夹显示为"
+    },
+    "Sidebar": {
+      "UseSidebar": "显示右侧边栏"
+    }
+  },
+  "Stores": {
+    "Auth": {
+      "GuestUserAdded": "访客用户添加成功！",
+      "ProfileUpdated": "个人资料更新成功！",
+      "UserAddedSucc": "用户添加成功！",
+      "UserDeleted": "{user} 已成功删除！"
+    },
+    "Player": {
+      "AutoplayBlockedError": "请点击页面任意位置后重试（自动播放被阻止）",
+      "LoadErrorWithArg": "无法加载：{queue}",
+      "PlayerErrorWithArg": "播放器错误：{msg}"
+    },
+    "Queue": {
+      "AddedTrack": "已将 1 首曲目添加到队列"
+    },
+    "Tracklist": {
+      "AddTrackToQueue": "已将 {n} 首曲目添加到队列"
+    }
+  },
+  "TrackItem": {
+    "AddToFavorites": "添加到收藏",
+    "RemoveFromFavorites": "从收藏中移除",
+    "RemoveFromQueue": "从队列移除"
+  },
+  "UpNext": {
+    "NextUp": "接下来",
+    "PlayNextSong": "播放下一首"
+  },
+  "UpdatePlaylist": {
+    "ImagePosition": "调整图片位置 • {pos} %",
+    "Name": "播放列表名称",
+    "SquareCover": "显示方形封面图片"
+  },
+  "UsePlayFrom": {
+    "AlbumTracksNotFound": "未找到专辑曲目",
+    "ArtistTracksNotFound": "未找到艺术家曲目",
+    "FolderTracksNotFound": "未找到文件夹曲目"
+  },
+  "Utils": {
+    "FormatTime": {
+      "Hour": "{hrs} 小时",
+      "Minute": "{mnt} 分钟",
+      "Second": "{sec} 秒"
+    },
+    "PlayingFrom": {
+      "FavoriteTracks": "收藏的曲目",
+      "NoSource": "👻 无来源",
+      "SearchFrom": "搜索：“{source}”",
+      "YourLibrary": "你的音乐库"
+    }
+  },
+  "Views": {
+    "AlbumViews": {
+      "MoreFrom": "更多来自 {art}",
+      "OtherVersions": "其他版本",
+      "RelatedAlbums": "相关专辑",
+      "Released": "发行于 {date}"
+    },
+    "ArtistDiscography": {
+      "AllAlbums": "所有专辑",
+      "Contributions": "参与作品",
+      "NoContributions": "没有参与作品",
+      "NoContributionsDesc": "未找到 {artist} 的{type}"
+    },
+    "FavCardScroller": {
+      "Desc": "你收藏了 {nelem} 个{type}",
+      "Title": "收藏的{item}"
+    },
+    "FavoriteTracks": {
+      "Description": "你收藏了 {n_tr} 首曲目",
+      "ClassicalDescription": "你收藏了 {n_tr} 个乐章",
+      "Title": "收藏的曲目",
+      "ClassicalTitle": "收藏的古典音乐"
+    },
+    "Favorites": {
+      "CountStats": "{tra} 首曲目 • {alb} 张专辑 • {art} 位艺术家",
+      "Description": "点击心形图标即可将曲目、专辑和艺术家添加到收藏",
+      "NoFavoritesFound": "没有收藏",
+      "Title": "收藏",
+      "AllTracks": "全部",
+      "Tracks": "曲目",
+      "Classical": "古典",
+      "NoClassical": "还没有收藏的古典音乐",
+      "NoClassicalDescription": "你收藏的乐章会显示在这里",
+      "Works": "作品",
+      "Work": "部作品",
+      "Composers": "作曲家",
+      "Composer": "位作曲家"
+    },
+    "FolderView": {
+      "FolderIsEmpty": "文件夹为空",
+      "NoIndexedTracks": "你尝试访问的文件夹没有已索引的曲目。请向此文件夹添加曲目后重试",
+      "NoResultFound": "没有找到结果",
+      "NoTracksForQuery": "此目录中没有与查询匹配的曲目或文件夹：{query}"
+    },
+    "Header": {
+      "TotalAlbumAndArtists": "你的媒体库中有 {tot} 个{what}"
+    },
+    "LyricView": {
+      "NoLyricsFoundFirst": "你没有",
+      "NoLyricsFoundSecond": "这首歌的歌词",
+      "SearchOnline": "在线搜索",
+      "Searching": "搜索中...",
+      "Unsynced": "未同步"
+    },
+    "MixListView": {
+      "MixesBasedOnListening": "{n} 个混音集 • 基于你最近收听的艺术家",
+      "OtherMixes": "其他{type}混音集",
+      "SavedMixes": "已保存的混音集",
+      "mixes": "混音集"
+    },
+    "MixView": {
+      "MixNotFound": "404：未找到混音集"
+    },
+    "NotFound": {
+      "Error": "404！页面未找到！"
+    },
+    "PlaylistList": {
+      "AllPlaylists": "所有播放列表",
+      "Description": "你的媒体库中有 {n} 个播放列表",
+      "MixesDescription": "你保存了 {n} 个混音",
+      "NoItemDescription": "右键点击曲目并选择“添加到播放列表”即可创建播放列表",
+      "NoMixesFound": "未找到混音",
+      "NoPlaylistsFound": "没有找到播放列表",
+      "OtherPlaylists": "其他播放列表",
+      "SavedMixes": "已保存的混音",
+      "SearchMixes": "搜索混音",
+      "SearchPlaylist": "搜索播放列表",
+      "Title": "播放列表"
+    },
+    "PlaylistView": {
+      "AddMoreDesc": "右键点击曲目并选择“添加到播放列表”即可向此播放列表添加曲目",
+      "NoTracks": "此播放列表中没有曲目"
+    },
+    "SearchView": {
+      "NoResults": "没有{page}结果",
+      "NoResultsDesc": "结果将显示在这里",
+      "ResultsForQuery": "{query} 的结果将显示在这里",
+      "TypeToSearch": "输入以搜索{what}",
+      "TypeToSearchTracks": "输入以搜索曲目"
+    },
+    "Stats": {
+      "Description": "你过去一周的收听统计",
+      "Title": "统计"
+    },
+    "WorkView": {
+      "Movements": "{n}/{total} 个乐章",
+      "OtherRecordings": "其他录音",
+      "MovementCount": "{n} 个乐章",
+      "Performers": "演奏者",
+      "DedicatedTo": "献给{name}",
+      "Composed": "创作",
+      "Published": "出版",
+      "Key": "调性",
+      "Instrumentation": "编制"
+    },
+    "Listening": {
+      "ArtistRank": "艺术家排名",
+      "ComposerRank": "作曲家排名",
+      "AlbumRank": "专辑排名",
+      "OfArtists": "共 {n} 位艺术家",
+      "OfComposers": "共 {n} 位作曲家",
+      "OfAlbums": "共 {n} 张专辑",
+      "TimeListened": "收听时长",
+      "AllTime": "全部时间",
+      "ListenedAllTime": "累计收听",
+      "PlayCount": "播放次数",
+      "Plays": "播放 {n} 次",
+      "LastPlayed": "上次播放于{ago}",
+      "NotPlayed": "尚未播放",
+      "MostPlayedAlbum": "最常听的专辑",
+      "MostPlayedWork": "最常听的作品",
+      "TopAlbum": "最常听的专辑（{time}）",
+      "TopTrack": "最常听的曲目（{time}）",
+      "ShortTime": "{h} 小时 {m} 分钟",
+      "ShortMinutes": "{m} 分钟"
+    },
+    "ComposerView": {
+      "Composer": "作曲家",
+      "WorksInLibrary": "资料库中有 {n} 部作品",
+      "AlbumCount": "{n} 张专辑",
+      "PlayAll": "全部播放",
+      "ShuffleWorks": "随机播放作品",
+      "Works": "作品",
+      "Movements": "乐章",
+      "All": "全部",
+      "Recordings": "{n} 个录音",
+      "Albums": "专辑",
+      "About": "简介",
+      "ReadMore": "阅读更多",
+      "ShowLess": "收起",
+      "SourceLabel": "来源：",
+      "Wikipedia": "维基百科",
+      "Interpreters": "常见演奏者",
+      "WorkCount": "{n} 部作品",
+      "Performer": "演奏者",
+      "Shuffle": "随机播放",
+      "Repertoire": "曲目",
+      "With": "与 {names} 合作",
+      "ClassicalAlbums": "古典专辑",
+      "LiveAlbums": "现场专辑",
+      "Soundtracks": "原声带",
+      "Composers": "作曲家",
+      "PerformsWith": "合作演奏者"
+    },
+    "ClassicalHome": {
+      "Description": "欢迎来到你的古典音乐资料库",
+      "Title": "古典",
+      "Albums": "{n} 张专辑",
+      "Tracks": "{n} 首曲目",
+      "Listened": "已收听 {time}",
+      "ContinueListening": "继续收听",
+      "AlbumsTitle": "专辑",
+      "RecentlyAdded": "最近添加",
+      "FavoriteWorks": "收藏的作品",
+      "Composers": "作曲家",
+      "BrowseByEra": "按时期浏览",
+      "BrowseByInstrument": "按乐器浏览",
+      "BrowseByType": "按作品类型浏览",
+      "ReturnTo": "待继续的作品",
+      "Performers": "演奏者",
+      "Plays": "播放 {n} 次",
+      "Today": "至今"
+    }
+  },
+  "CommandPalette": {
+    "AlbumCount": "{n} 张专辑",
+    "Albums": "专辑",
+    "AlbumsBy": "专辑 · {name}",
+    "Artist": "艺术家",
+    "Artists": "艺术家",
+    "Label": "跳转到艺术家或专辑",
+    "Loading": "加载中…",
+    "Move": "移动",
+    "NoMatches": "没有匹配结果",
+    "Open": "打开",
+    "Or": "或",
+    "Placeholder": "跳转到艺术家或专辑",
+    "Play": "播放"
+  },
+  "EditArtist": {
+    "ApplyCrop": "应用裁剪",
+    "Back": "返回",
+    "Cancel": "取消",
+    "CropSubtitle": "正方形，1:1",
+    "CropTitle": "裁剪图片",
+    "DisplayName": "显示名称",
+    "DisplayNameHelp": "仅在艺术家页面显示。留空则使用默认名称。",
+    "DragToReposition": "拖动以调整位置",
+    "EditArtist": "编辑艺术家",
+    "Save": "保存",
+    "Title": "编辑艺术家",
+    "Zoom": "缩放"
+  },
+  "RemoteControl": {
+    "App": "Swing Music {platform} 版",
+    "Connecting": "连接中…",
+    "Controlling": "正在播放的设备",
+    "Devices": "设备",
+    "Disconnect": "断开连接",
+    "DisconnectedHelp": "此浏览器独立播放。你的其他设备无法看到或控制它。",
+    "DisconnectedTitle": "已断开",
+    "Idle": "空闲",
+    "NoOtherDevices": "没有其他设备",
+    "NoOtherDevicesHelp": "在你的其他设备上打开 Swing Music，并使用与此处相同的账户登录。",
+    "OtherDevices": "其他设备",
+    "NotConnected": "未连接",
+    "PlayingOn": "正在播放于",
+    "Reconnect": "重新连接",
+    "ThisBrowser": "此浏览器"
+  },
+  "ImagePicker": {
+    "Change": "更换",
+    "NewImage": "新图片",
+    "CurrentImage": "当前图片",
+    "Unsaved": "未保存",
+    "Upload": "上传",
+    "Crop": "裁剪",
+    "DropTitle": "松开以用作艺术家图片",
+    "DropSubtitle": "接下来会将其裁剪为正方形",
+    "Help": "在此对话框中任意位置拖放或粘贴图片。"
+  },
+  "EditableImage": {
+    "PasteTarget": "粘贴图片以替换艺术家图片"
+  },
+  "YMNav": {
+    "Brand": "Swing Music",
+    "Home": "Home",
+    "Search": "Search",
+    "Tracks": "My tracks",
+    "Albums": "Albums",
+    "Artists": "Artists",
+    "Playlists": "Playlists",
+    "Downloads": "Downloads",
+    "NowPlaying": "Now playing",
+    "Scan": "Scan library",
+    "Scanning": "Scanning...",
+    "ScanStarted": "Library scan started",
+    "ScanFailed": "Could not start the scan",
+    "Settings": "Settings",
+    "Menu": "Menu",
+    "SearchPlaceholder": "Tracks, albums, artists"
+  },
+  "YMHome": {
+    "Subtitle": "Your music, your mixes, your mood",
+    "MyMix": "My mix",
+    "FilterAll": "For me",
+    "FilterEnergetic": "Energetic",
+    "FilterCalm": "Calm",
+    "RecentlyPlayed": "Recently played",
+    "RecentlyAdded": "Recently added",
+    "ForYou": "For you",
+    "GoodNight": "Good night, {name}",
+    "GoodMorning": "Good morning, {name}",
+    "GoodDay": "Good day, {name}",
+    "GoodEvening": "Good evening, {name}"
+  },
+  "YMTile": {
+    "Play": "Play",
+    "Pause": "Pause",
+    "AddToQueue": "Add to queue"
+  },
+  "YMTrack": {
+    "Like": "Like"
+  },
+  "YMPlayer": {
+    "NothingPlaying": "Nothing playing",
+    "Play": "Play",
+    "Pause": "Pause",
+    "Next": "Next",
+    "Previous": "Previous",
+    "Shuffle": "Shuffle",
+    "Queue": "Queue",
+    "Lyrics": "Lyrics",
+    "Volume": "Volume"
+  },
+  "YMNowPlaying": {
+    "Close": "Close",
+    "LoadingLyrics": "Loading lyrics...",
+    "NoLyrics": "No lyrics for this track"
+  },
+  "YMQueue": {
+    "Title": "Queue",
+    "Empty": "The queue is empty",
+    "Close": "Close",
+    "Remove": "Remove",
+    "Clear": "Clear queue"
+  },
+  "YMLibrary": {
+    "MyTracks": "My tracks",
+    "Albums": "Albums",
+    "Artists": "Artists",
+    "Subtitle": "Everything in your library",
+    "Shuffle": "Shuffle",
+    "More": "Show more",
+    "Empty": "Nothing here yet",
+    "AlbumsCount": "{n} albums"
+  },
+  "YMDownloads": {
+    "Title": "Downloads",
+    "Subtitle": "Paste a SoundCloud or Yandex Music link: a track, an album or a playlist. Duplicates are skipped, tags, covers and lyrics are filled in.",
+    "Placeholder": "https://music.yandex.ru/album/... or https://soundcloud.com/...",
+    "Download": "Download",
+    "Submitting": "Sending...",
+    "History": "Recent jobs",
+    "Empty": "No downloads yet",
+    "SubmitError": "Could not start the download",
+    "States": {
+      "queued": "queued",
+      "resolving": "resolving",
+      "downloading": "downloading",
+      "finished": "done",
+      "error": "error"
+    }
+  }
+}
