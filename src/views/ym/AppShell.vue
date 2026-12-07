@@ -95,6 +95,8 @@ import ReloadSvg from '@/assets/icons/reload.svg'
 import SettingsSvg from '@/assets/icons/settings.svg'
 import AvatarSvg from '@/assets/icons/avatar.svg'
 import UsersSvg from '@/assets/icons/user-group.svg'
+import FlagSvg from '@/assets/icons/flag.svg'
+import BlockSvg from '@/assets/icons/block.svg'
 
 import PlayerBar from '@/ym/PlayerBar.vue'
 import NowPlayingOverlay from '@/ym/NowPlayingOverlay.vue'
@@ -130,7 +132,13 @@ const items = computed(() => [
     { key: 'playlists', label: t('YMNav.Playlists'), to: { name: 'PlaylistList' }, icon: PlaylistSvg },
     { key: 'downloads', label: t('YMNav.Downloads'), to: { name: 'YmDownloads' }, icon: CloudSvg },
     // admins only: the item is not rendered for anybody else
-    ...(auth.is_admin ? [{ key: 'users', label: t('YMNav.Users'), to: { name: 'YmUsers' }, icon: UsersSvg }] : []),
+    ...(auth.is_admin
+        ? [
+              { key: 'users', label: t('YMNav.Users'), to: { name: 'YmUsers' }, icon: UsersSvg },
+              { key: 'complaints', label: t('YMNav.Complaints'), to: { name: 'YmComplaints' }, icon: FlagSvg },
+              { key: 'bans', label: t('YMNav.Bans'), to: { name: 'YmBans' }, icon: BlockSvg },
+          ]
+        : []),
 ])
 // "now playing" is not a page of its own: it expands the player into the
 // full-screen view with synced lyrics

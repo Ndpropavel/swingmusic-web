@@ -51,7 +51,7 @@ const plain: User = { id: 2, username: 'carol', roles: [], extra: null }
 async function render(component: Component, props: Record<string, unknown> = {}) {
     const router = createRouter({
         history: createMemoryHistory(),
-        routes: ['Home', 'SearchView', 'YmTracks', 'YmAlbums', 'YmArtists', 'PlaylistList', 'YmDownloads', 'YmUsers', 'YmAccount', 'SettingsView'].map(
+        routes: ['Home', 'SearchView', 'YmTracks', 'YmAlbums', 'YmArtists', 'PlaylistList', 'YmDownloads', 'YmUsers', 'YmAccount', 'SettingsView', 'YmBans', 'YmComplaints', 'YmMyComplaints'].map(
             (name, i) => ({ path: i ? `/${name.toLowerCase()}/:page?/:tab?` : '/', name, component: { render: () => null } })
         ),
     })

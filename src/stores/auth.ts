@@ -19,6 +19,7 @@ import { NotifType, useToast } from '@/stores/notification'
 import { useT } from '@/i18n'
 import { EmailAuthError, serverErrorKey } from '@/ym/emailAuth'
 import { clearRegistrationClosed, markRegistrationClosed } from '@/ym/registration'
+import { catchBanned, clearBanNotice } from '@/ym/banNotice'
 
 const { t } = useT()
 const MAX_IMAGE_BYTES = 5 * 1024 * 1024
@@ -65,17 +66,23 @@ export default defineStore('authStore', {
             const modal = useModal()
 
             if (res.status === 200) {
+                clearBanNotice()
                 this.showSuccess(res.data.msg)
                 modal.hideModal()
                 window.location.reload()
-            } else {
+            } else if (!catchBanned(res, username)) {
+                // a ban is explained in the login modal itself, not in a toast
                 this.showResMsgOrGenericError(res)
             }
         },
         /** Returns null on success, otherwise the error key for the form. */
         async loginWithEmail(email: string, password: string): Promise<EmailAuthError | null> {
             const res = await loginWithEmail(email, password)
-            if (res.status !== 200) return serverErrorKey(res)
+            if (res.status !== 200) {
+                if (catchBanned(res, email.trim())) return 'Banned'
+                return serverErrorKey(res)
+            }
+            clearBanNotice()
 
             this.showSuccess(res.data.msg)
             useModal().hideModal()

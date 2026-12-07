@@ -15,7 +15,12 @@
             <button class="back back2 rounded-sm" :title="$t('AuthLogin.BackToSelection')"><span>{{ $t('AuthLogin.Back') }}</span> <ArrowSvg /></button>
         </div>
 
-        <div v-if="emailMode" class="alcontent">
+        <!-- 403 {error: "banned"}: the reason, the term and the "appeal" link -->
+        <div v-if="banNotice" class="alcontent">
+            <BannedNotice :notice="banNotice" />
+        </div>
+
+        <div v-else-if="emailMode" class="alcontent">
             <EmailAuthForm :initial-mode="emailMode" />
             <div class="guestlink" @click="emailMode = null">
                 <span>{{ $t('EmailAuth.BackToUsers') }}</span>
@@ -63,7 +68,7 @@
                 {{ $t('EmailAuth.RegistrationClosedNote') }}
             </p>
         </div>
-        <div v-if="guestAllowed" class="guestlink" @click="() => guestLogin()">
+        <div v-if="guestAllowed && !banNotice" class="guestlink" @click="() => guestLogin()">
             <span>{{ $t('AuthLogin.ContinueAsGuest') }} </span>
         </div>
     </div>
@@ -83,6 +88,8 @@ import User from '../shared/LoginUserCard.vue'
 import EmailAuthForm from '@/ym/EmailAuthForm.vue'
 import { EmailAuthMode } from '@/ym/emailAuth'
 import { registrationClosed } from '@/ym/registration'
+import { banNotice } from '@/ym/banNotice'
+import BannedNotice from '@/ym/moderation/BannedNotice.vue'
 
 const auth = useAuth()
 

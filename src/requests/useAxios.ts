@@ -4,6 +4,9 @@ import useModal from '@/stores/modal'
 
 import useLoaderStore from '@/stores/loader'
 import { logoutUser } from './auth'
+import { catchBanned } from '@/ym/banNotice'
+
+const LOGIN_URLS = ['/auth/login', '/api/auth/login']
 
 if (window.location.protocol === 'https:') {
     const meta = document.createElement('meta');
@@ -54,6 +57,13 @@ export default async (args: FetchProps, withCredentials: boolean = true) => {
             isSignatureError = error.response.data.msg == 'Signature verification failed'
         } catch (error) {
             console.error('Error:', error)
+        }
+
+        // a banned account: its session stops working on every request. The
+        // login modal shows the reason and the "appeal" link; on the login
+        // requests themselves the auth store handles it (and knows the login)
+        if (catchBanned({ status: error.response?.status, data: error.response?.data })) {
+            if (!LOGIN_URLS.some(url => args.url.endsWith(url))) useModal().showLoginModal()
         }
 
         if (error.response?.status === 422 && isSignatureError) {

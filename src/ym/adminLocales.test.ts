@@ -38,3 +38,34 @@ describe('strings of the users / account pages', () => {
         error.mockRestore()
     })
 })
+
+describe('strings of bans, complaints and appeals', () => {
+    it('all compile and render with their parameters', () => {
+        const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+        const error = vi.spyOn(console, 'error').mockImplementation(() => {})
+        const i18n = createI18n({ legacy: false, locale: 'en_US', messages: { en_US: en } })
+        const t = i18n.global.t
+
+        const all = [
+            ...keys(en.YMModeration as Tree, 'YMModeration'),
+            'YMNav.Complaints',
+            'YMNav.Bans',
+            'YMAccount.MyComplaints',
+            'YMTrack.More',
+            'Menus.Track.Report',
+            'EmailAuth.Errors.Banned',
+        ]
+        const params = { user: 'bob', date: 'Dec 8, 2026', action: 'Ban', id: 7, target: 'bob' }
+        for (const key of all) {
+            const text = t(key, params)
+            expect(text, key).not.toBe(key)
+            expect(text, key).not.toMatch(/\{\w+\}/)
+        }
+        expect(t('YMModeration.Resolve.Title', params)).toBe('Ban — #7')
+        expect(t('YMModeration.Appeal.Accepted')).toContain('e-mail')
+        expect(warn).not.toHaveBeenCalled()
+        expect(error).not.toHaveBeenCalled()
+        warn.mockRestore()
+        error.mockRestore()
+    })
+})

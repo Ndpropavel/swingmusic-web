@@ -31,6 +31,7 @@ export type EmailAuthError =
     | 'RegistrationClosed'
     | 'InvalidCredentials'
     | 'Throttled'
+    | 'Banned'
     | 'Generic'
 
 export function isValidEmail(value: string): boolean {
@@ -66,6 +67,7 @@ const SERVER_ERRORS: Record<string, EmailAuthError> = {
     registration_closed: 'RegistrationClosed',
     invalid_credentials: 'InvalidCredentials',
     throttled: 'Throttled',
+    banned: 'Banned',
 }
 
 /** Maps a failed response of /api/auth/{login,register} to an i18n key. */

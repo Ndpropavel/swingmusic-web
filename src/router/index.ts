@@ -43,6 +43,9 @@ const YmDownloadsPage = () => import('@/views/ym/DownloadsPage.vue')
 const YmArtistPage = () => import('@/views/ym/ArtistPage.vue')
 const YmUsersPage = () => import('@/views/ym/UsersPage.vue')
 const YmAccountPage = () => import('@/views/ym/AccountPage.vue')
+const YmBansPage = () => import('@/views/ym/BansPage.vue')
+const YmComplaintsPage = () => import('@/views/ym/ComplaintsPage.vue')
+const YmMyComplaintsPage = () => import('@/views/ym/MyComplaintsPage.vue')
 
 const folder = {
     path: '/folder/:path',
@@ -312,6 +315,28 @@ const ymAccount = {
     children: [{ path: '', component: YmAccountPage }],
 }
 
+// admin pages check the role themselves, like /admin/users
+const ymBans = {
+    path: '/admin/bans',
+    name: 'YmBans',
+    component: AppShell,
+    children: [{ path: '', component: YmBansPage }],
+}
+
+const ymComplaints = {
+    path: '/admin/complaints',
+    name: 'YmComplaints',
+    component: AppShell,
+    children: [{ path: '', component: YmComplaintsPage }],
+}
+
+const ymMyComplaints = {
+    path: '/complaints',
+    name: 'YmMyComplaints',
+    component: AppShell,
+    children: [{ path: '', component: YmMyComplaintsPage }],
+}
+
 const AlbumListView = {
     path: '/albums',
     name: 'AlbumListView',
@@ -392,6 +417,9 @@ const routes = [
     ymDownloads,
     ymUsers,
     ymAccount,
+    ymBans,
+    ymComplaints,
+    ymMyComplaints,
     AlbumListView,
     ArtistListView,
     Stats,
@@ -409,6 +437,9 @@ const Routes = {
     ymDownloads: ymDownloads.name,
     ymUsers: ymUsers.name,
     ymAccount: ymAccount.name,
+    ymBans: ymBans.name,
+    ymComplaints: ymComplaints.name,
+    ymMyComplaints: ymMyComplaints.name,
     folder: folder.name,
     playlists: playlists.name,
     playlist: playlistView.name,

@@ -3,6 +3,10 @@
         <header class="ym-page-head">
             <h1>{{ $t('YMUsers.Title') }}</h1>
             <p class="ym-page-sub">{{ $t('YMUsers.Subtitle') }}</p>
+            <nav v-if="auth.is_admin" class="ym-chips ym-users-links">
+                <router-link class="ym-chip" :to="{ name: 'YmBans' }">{{ $t('YMModeration.Bans.Title') }}</router-link>
+                <router-link class="ym-chip" :to="{ name: 'YmComplaints' }">{{ $t('YMModeration.Complaints.Title') }}</router-link>
+            </nav>
         </header>
 
         <!-- the current user is fetched after the first route renders -->
@@ -66,8 +70,17 @@
                                     <span class="ym-user-badge" :class="primaryRole(user.roles)">
                                         {{ roleLabel(primaryRole(user.roles)) }}
                                     </span>
+                                    <span
+                                        v-if="banOf(user)"
+                                        class="ym-badge banned"
+                                        :title="banTitle(banOf(user))"
+                                        data-test="banned-badge"
+                                    >
+                                        {{ $t('YMModeration.Bans.Badge') }}
+                                    </span>
                                 </div>
                                 <div class="ym-user-email">{{ userEmail(user) || $t('YMUsers.NoEmail') }}</div>
+                                <div v-if="banOf(user)" class="ym-user-ban">{{ banTitle(banOf(user)) }}</div>
                             </div>
                         </div>
 
@@ -83,6 +96,27 @@
                             </select>
                             <button class="ym-chip" type="button" :disabled="busyId === user.id" @click="openPanel(user, 'password')">
                                 {{ $t('YMUsers.ChangePassword') }}
+                            </button>
+                            <button
+                                v-if="banOf(user)"
+                                class="ym-chip"
+                                type="button"
+                                :disabled="busyId === user.id"
+                                data-test="user-unban"
+                                @click="unban(user)"
+                            >
+                                {{ $t('YMModeration.Bans.Unban') }}
+                            </button>
+                            <button
+                                v-else-if="!isSelf(user)"
+                                class="ym-chip ym-chip-danger"
+                                type="button"
+                                :disabled="busyId === user.id || isLastAdmin(user, users)"
+                                :title="isLastAdmin(user, users) ? $t('YMUsers.LastAdmin') : ''"
+                                data-test="user-ban"
+                                @click="banning = user.username"
+                            >
+                                {{ $t('YMModeration.Bans.Ban') }}
                             </button>
                             <button
                                 v-if="!isSelf(user)"
@@ -150,6 +184,8 @@
                 </ul>
             </section>
         </template>
+
+        <BanDialog :username="banning" @close="banning = null" @banned="onBanned" />
     </div>
 </template>
 
@@ -175,6 +211,9 @@ import {
     validatePassword,
 } from '@/ym/users'
 import { MIN_PASSWORD_LENGTH } from '@/ym/emailAuth'
+import { Ban, fetchBans, unbanUser, userBan } from '@/ym/moderation'
+import BanDialog from '@/ym/moderation/BanDialog.vue'
+import { formatDate } from '@/ym/moderation/format'
 
 type PanelKind = 'password' | 'delete'
 
@@ -195,6 +234,48 @@ const newPassword = ref('')
 const newPasswordConfirm = ref('')
 const busyId = ref<number | null>(null)
 const rowError = ref<{ id: number; message: string } | null>(null)
+
+// active bans by username: GET /api/admin/users/bans, with `extra.banned` on
+// the user as the fallback (e.g. while the bans list fails to load)
+const bans = ref<Map<string, Ban>>(new Map())
+const banning = ref<string | null>(null)
+
+function banOf(user: User): Ban | null {
+    return bans.value.get(user.username) ?? userBan(user)
+}
+
+function banTitle(ban: Ban | null): string {
+    if (!ban) return ''
+    const term = ban.until ? t('YMModeration.Bans.UntilDate', { date: formatDate(ban.until) }) : t('YMModeration.Banned.Forever')
+    return ban.reason ? `${term} · ${ban.reason}` : term
+}
+
+async function loadBans() {
+    const res = await fetchBans()
+    // a failure here is not fatal: the badge falls back to extra.banned
+    if (res.ok) bans.value = new Map(res.data.map(b => [b.username, b]))
+}
+
+async function onBanned(username: string, message: string) {
+    banning.value = null
+    notify(message || t('YMModeration.Bans.BannedToast', { user: username }))
+    await Promise.all([load(), loadBans()])
+}
+
+async function unban(user: User) {
+    await runForRow(user, async () => {
+        const res = await unbanUser(user.username)
+        if (!res.ok) return res.message
+        const next = new Map(bans.value)
+        next.delete(user.username)
+        bans.value = next
+        if (user.extra && typeof user.extra === 'object') {
+            user.extra = { ...user.extra, banned: null }
+        }
+        notify(res.data || t('YMModeration.Bans.UnbannedToast', { user: user.username }))
+        return null
+    })
+}
 
 function roleLabel(role: Role): string {
     return t(`YMUsers.Roles.${role}`)
@@ -319,7 +400,10 @@ async function remove(user: User) {
 watch(
     () => auth.is_admin,
     isAdmin => {
-        if (isAdmin) load()
+        if (isAdmin) {
+            load()
+            loadBans()
+        }
     },
     { immediate: true }
 )
@@ -471,6 +555,16 @@ select {
     max-width: 100%;
 }
 
+.ym-users-links {
+    margin: 0.75rem 0 0;
+}
+
+.ym-user-ban {
+    color: var(--nx-danger);
+    font-size: 0.8rem;
+    overflow-wrap: anywhere;
+}
+
 .ym-user-email {
     color: var(--nx-text-dim);
     font-size: 0.82rem;
@@ -520,15 +614,6 @@ select {
     .ym-chip {
         height: 2.2rem;
         padding: 0 0.9rem;
-    }
-}
-
-.ym-chip-danger {
-    color: var(--nx-danger);
-
-    &.solid {
-        background: var(--nx-danger);
-        color: #fff;
     }
 }
 

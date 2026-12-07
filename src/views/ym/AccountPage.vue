@@ -10,9 +10,14 @@
                 <div class="ym-account-name">{{ auth.user.username }}</div>
                 <span class="ym-account-role" :class="role">{{ $t(`YMUsers.Roles.${role}`) }}</span>
             </div>
-            <router-link v-if="auth.is_admin" class="ym-chip" :to="{ name: 'YmUsers' }">
-                {{ $t('YMNav.Users') }}
-            </router-link>
+            <div class="ym-account-links">
+                <router-link class="ym-chip" :to="{ name: 'YmMyComplaints' }" data-test="my-complaints-link">
+                    {{ $t('YMAccount.MyComplaints') }}
+                </router-link>
+                <router-link v-if="auth.is_admin" class="ym-chip" :to="{ name: 'YmUsers' }">
+                    {{ $t('YMNav.Users') }}
+                </router-link>
+            </div>
         </section>
 
         <section class="ym-account-card" data-test="email-block">
@@ -207,6 +212,12 @@ watch(
 
 .ym-account-profile .ym-chip {
     text-decoration: none;
+}
+
+.ym-account-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
 }
 
 .ym-account-email-value {

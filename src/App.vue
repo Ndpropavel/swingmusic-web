@@ -3,6 +3,7 @@
     <Modal v-if="!hideUI" />
     <Notification v-if="!hideUI" />
     <CommandPalette v-if="!hideUI" />
+    <ReportDialog v-if="!hideUI" />
     <div id="drag-img" class="ellip2" style=""></div>
     <section
         v-if="!hideUI"
@@ -74,6 +75,7 @@ import ContextMenu from '@/components/ContextMenu.vue'
 import Modal from '@/components/modal.vue'
 import Notification from '@/components/Notification.vue'
 import CommandPalette from '@/components/CommandPalette.vue'
+import ReportDialog from '@/ym/moderation/ReportDialog.vue'
 
 // @app-grid-components
 import BottomBar from '@/components/BottomBar/BottomBar.vue'

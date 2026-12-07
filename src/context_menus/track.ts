@@ -6,7 +6,9 @@ import { Option } from '@/interfaces'
 import { openInFiles } from '@/requests/folders'
 import { addTracksToPlaylist, removeTracks } from '@/requests/playlists'
 
-import { AddToQueueIcon, AlbumIcon, ArtistIcon, DeleteIcon, FolderIcon, PlayNextIcon, PlusIcon } from '@/icons'
+import { AddToQueueIcon, AlbumIcon, ArtistIcon, DeleteIcon, FlagIcon, FolderIcon, PlayNextIcon, PlusIcon } from '@/icons'
+import { openReport } from '@/ym/moderation/reportTarget'
+import useAuth from '@/stores/auth'
 import useAlbumStore from '@/stores/pages/album'
 import usePlaylistStore from '@/stores/pages/playlist'
 import useWorkStore from '@/stores/pages/work'
@@ -153,6 +155,16 @@ export default async (track: Track): Promise<Option[]> => {
         icon: AlbumIcon,
     }
 
+    const isGuest = (useAuth().user.roles ?? []).includes('guest')
+    const report: Option = {
+        label: t('Menus.Track.Report'),
+        action: () => {
+            const artist = track.artists[0]?.name
+            openReport({ type: 'track', id: track.trackhash, label: artist ? `${track.title} — ${artist}` : track.title })
+        },
+        icon: FlagIcon,
+    }
+
     // const del_track: Option = {
     //   label: t('Menus.Track.DeleteTrack'),
     //   action: () => console.log("Delete Track"),
@@ -185,6 +197,8 @@ export default async (track: Track): Promise<Option[]> => {
         go_to_artist,
         open_in_explorer,
         get_find_on_social('track', `${track.title} ${track.artists[0].name}`),
+        // the server refuses complaints from the shared guest account
+        ...(isGuest ? [] : [report]),
         // del_track,
     ]
 

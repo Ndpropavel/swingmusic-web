@@ -6,6 +6,7 @@
         tabindex="0"
         @click="playTracks(source(), track)"
         @keydown.enter="playTracks(source(), track)"
+        @contextmenu.prevent="showMenu"
     >
         <span v-if="!compact" class="ym-row-cover">
             <img v-if="validCover" :src="validCover" alt="" loading="lazy" @error="broken = true" />
@@ -21,6 +22,14 @@
             </button>
             <span v-if="track.explicit" class="ym-explicit">E</span>
             <span class="ym-row-duration">{{ formatDuration(track.duration) }}</span>
+            <!-- touch screens have no right click -->
+            <button class="ym-more" :aria-label="$t('YMTrack.More')" @click.stop="showMenu">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                    <circle cx="5" cy="12" r="1.8" fill="currentColor" />
+                    <circle cx="12" cy="12" r="1.8" fill="currentColor" />
+                    <circle cx="19" cy="12" r="1.8" fill="currentColor" />
+                </svg>
+            </button>
         </span>
     </div>
 </template>
@@ -34,6 +43,7 @@ import { artistNames, formatDuration } from './format'
 import { playTracks } from '@/helpers/playTracks'
 import { favType } from '@/enums'
 import { addFavorite, removeFavorite } from '@/requests/favorite'
+import { showTrackContextMenu } from '@/helpers/contextMenuHandler'
 
 const props = withDefaults(
     defineProps<{
@@ -54,6 +64,12 @@ const initial = computed(() => (props.track?.title || '?').slice(0, 1).toUpperCa
 
 function source() {
     return props.context && props.context.length ? props.context : [props.track]
+}
+
+// right click: the regular track menu (play next, add to playlist, report...)
+const menuOpen = ref(false)
+function showMenu(e: MouseEvent) {
+    showTrackContextMenu(e, props.track, menuOpen)
 }
 
 function toggleLike() {
@@ -168,6 +184,34 @@ function toggleLike() {
         :deep(svg) {
             fill: var(--nx-accent);
         }
+    }
+}
+
+.ym-more {
+    border: none;
+    background: none;
+    cursor: pointer;
+    color: #6f6f77;
+    display: grid;
+    place-items: center;
+    padding: 0.2rem;
+    border-radius: 50%;
+    opacity: 0;
+
+    &:hover,
+    &:focus-visible {
+        color: #fff;
+    }
+}
+
+.ym-row:hover .ym-more,
+.ym-row:focus-within .ym-more {
+    opacity: 1;
+}
+
+@media (hover: none) {
+    .ym-more {
+        opacity: 1;
     }
 }
 

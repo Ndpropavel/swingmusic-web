@@ -24,3 +24,4 @@ export { default as GridIcon } from "@/assets/icons/grid.svg?raw";
 export { default as ReloadIcon } from "@/assets/icons/reload.svg?raw";
 export {default as SettingsIcon } from "@/assets/icons/settings.svg?raw";
 export { default as MergeIcon } from "@/assets/icons/merge.svg?raw";
+export { default as FlagIcon } from "@/assets/icons/flag.svg?raw";

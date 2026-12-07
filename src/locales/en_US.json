@@ -73,7 +73,8 @@
       "RegistrationClosed": "Registration is closed on this server",
       "InvalidCredentials": "Wrong e-mail or password",
       "Throttled": "Too many attempts. Try again in a few minutes",
-      "Generic": "Something went wrong. Try again"
+      "Generic": "Something went wrong. Try again",
+      "Banned": "This account is banned"
     },
     "RegistrationClosedNote": "Sign-up is closed on this server. Ask an administrator to create an account for you."
   },
@@ -392,7 +393,8 @@
       "GoToAlbum": "Go to Album",
       "GoToArtist": "Go to Artist",
       "GoToFolder": "Go to Folder",
-      "OpenInFiles": "Open in files"
+      "OpenInFiles": "Open in files",
+      "Report": "Report"
     },
     "Utils": {
       "NewCollection": "New Collection",
@@ -1133,7 +1135,9 @@
     "Menu": "Menu",
     "SearchPlaceholder": "Tracks, albums, artists",
     "Users": "Users",
-    "Account": "Account"
+    "Account": "Account",
+    "Complaints": "Complaints",
+    "Bans": "Bans"
   },
   "YMHome": {
     "Subtitle": "Your music, your mixes, your mood",
@@ -1155,7 +1159,8 @@
     "AddToQueue": "Add to queue"
   },
   "YMTrack": {
-    "Like": "Like"
+    "Like": "Like",
+    "More": "More"
   },
   "YMPlayer": {
     "NothingPlaying": "Nothing playing",
@@ -1285,6 +1290,142 @@
         "SmtpError": "The mail server rejected the message. Check the SMTP settings and the server log.",
         "Generic": "Could not send the notification"
       }
+    },
+    "MyComplaints": "My reports"
+  },
+  "YMModeration": {
+    "Close": "Close",
+    "Cancel": "Cancel",
+    "Done": "Done",
+    "Working": "Please wait...",
+    "Loading": "Loading...",
+    "LoadMore": "Load more",
+    "AdminsOnly": "Only administrators can moderate accounts and reports.",
+    "Errors": {
+      "ReasonRequired": "Please give a reason",
+      "ReasonTooLong": "The reason is too long",
+      "DetailsTooLong": "The details are too long",
+      "LoginRequired": "Enter your username or e-mail"
+    },
+    "Durations": {
+      "1d": "1 day",
+      "7d": "7 days",
+      "30d": "30 days",
+      "forever": "Forever"
+    },
+    "Targets": {
+      "user": "User",
+      "track": "Track"
+    },
+    "Reasons": {
+      "spam": "Spam",
+      "abuse": "Abuse",
+      "harassment": "Harassment",
+      "copyright": "Copyright",
+      "inappropriate": "Inappropriate content",
+      "impersonation": "Impersonation",
+      "other": "Other"
+    },
+    "Statuses": {
+      "open": "Open",
+      "appeal": "Appeal",
+      "resolved": "Resolved",
+      "rejected": "Rejected"
+    },
+    "Actions": {
+      "ban": "Ban",
+      "unban": "Lift ban",
+      "reject": "Reject",
+      "dismiss": "Close"
+    },
+    "Ban": {
+      "Title": "Ban {user}",
+      "Reason": "Reason",
+      "ReasonPlaceholder": "The user will see this when signing in",
+      "Duration": "Duration",
+      "Submit": "Ban"
+    },
+    "Bans": {
+      "Title": "Bans",
+      "Subtitle": "Accounts that cannot sign in right now",
+      "Empty": "Nobody is banned",
+      "Badge": "Banned",
+      "Ban": "Ban",
+      "Unban": "Unban",
+      "Temporary": "Temporary",
+      "By": "Banned by",
+      "At": "Since",
+      "UntilDate": "until {date}",
+      "BannedToast": "{user} is banned",
+      "UnbannedToast": "{user} is unbanned"
+    },
+    "Complaints": {
+      "Title": "Complaints",
+      "Subtitle": "Reports from listeners and ban appeals",
+      "Tabs": {
+        "open": "Open",
+        "appeal": "Appeals",
+        "all": "All"
+      },
+      "Empty": {
+        "open": "No open complaints",
+        "appeal": "No appeals waiting",
+        "all": "No complaints yet"
+      },
+      "From": "From",
+      "Against": "About",
+      "Account": "Account",
+      "Reason": "Reason",
+      "AppealKind": "Ban appeal",
+      "ResolvedBy": "{user}:"
+    },
+    "Resolve": {
+      "Title": "{action} — #{id}",
+      "Note": "Note (optional)",
+      "NotePlaceholder": "Saved with the decision; may be e-mailed to the user",
+      "Hint": {
+        "ban": "Ban the account {target}. The complaint is closed.",
+        "unban": "Lift the ban of {target}. The appeal is closed.",
+        "reject": "Reject: no action is taken against {target}.",
+        "dismiss": "Close without any action."
+      },
+      "Done": {
+        "ban": "Complaint #{id}: account banned",
+        "unban": "Appeal #{id}: ban lifted",
+        "reject": "Complaint #{id} rejected",
+        "dismiss": "Complaint #{id} closed"
+      }
+    },
+    "Report": {
+      "Title": "Report",
+      "Reason": "Reason",
+      "ChooseReason": "Choose a reason",
+      "Details": "Details (optional)",
+      "DetailsPlaceholder": "What is wrong? Links, timestamps...",
+      "Submit": "Send report",
+      "Sent": "Thanks, the report was sent to the administrators. You can follow it under \"My reports\"."
+    },
+    "Mine": {
+      "Title": "My reports",
+      "Subtitle": "Reports you sent and what was decided",
+      "Empty": "You have not reported anything"
+    },
+    "Banned": {
+      "Title": "This account is banned",
+      "Reason": "Reason",
+      "Until": "Until",
+      "Forever": "Permanently",
+      "Appeal": "Appeal",
+      "Back": "Back"
+    },
+    "Appeal": {
+      "Title": "Appeal the ban",
+      "Hint": "Explain why the ban should be lifted. An administrator reviews every appeal.",
+      "Login": "Username or e-mail",
+      "Reason": "Your appeal",
+      "ReasonPlaceholder": "Why should the ban be lifted?",
+      "Submit": "Send appeal",
+      "Accepted": "Your appeal has been received. The answer will be sent to your e-mail."
     }
   }
 }
