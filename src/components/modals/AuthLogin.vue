@@ -15,7 +15,14 @@
             <button class="back back2 rounded-sm" :title="$t('AuthLogin.BackToSelection')"><span>{{ $t('AuthLogin.Back') }}</span> <ArrowSvg /></button>
         </div>
 
-        <div class="alcontent">
+        <div v-if="emailMode" class="alcontent">
+            <EmailAuthForm :initial-mode="emailMode" />
+            <div class="guestlink" @click="emailMode = null">
+                <span>{{ $t('EmailAuth.BackToUsers') }}</span>
+            </div>
+        </div>
+
+        <div v-else class="alcontent">
             <div v-if="!selected" class="helptext">
                 <div class="h2">{{ $t('AuthLogin.WelcomeBack') }}</div>
             </div>
@@ -46,6 +53,15 @@
                 <!-- v-if="username.length && password.length" -->
                 <button class="submit" :class="{ long: selected.username !== '' }">{{ $t('Common.LogIn') }}</button>
             </form>
+            <div class="email-links">
+                <button type="button" @click="emailMode = 'login'">{{ $t('EmailAuth.UseEmail') }}</button>
+                <button v-if="!registrationClosed" type="button" @click="emailMode = 'register'">
+                    {{ $t('EmailAuth.CreateAccount') }}
+                </button>
+            </div>
+            <p v-if="registrationClosed" class="registration-closed" data-test="registration-closed">
+                {{ $t('EmailAuth.RegistrationClosedNote') }}
+            </p>
         </div>
         <div v-if="guestAllowed" class="guestlink" @click="() => guestLogin()">
             <span>{{ $t('AuthLogin.ContinueAsGuest') }} </span>
@@ -64,11 +80,16 @@ import ArrowSvg from '../../assets/icons/expand.svg'
 import Logo from '../Logo.vue'
 import Input from '../shared/Input.vue'
 import User from '../shared/LoginUserCard.vue'
+import EmailAuthForm from '@/ym/EmailAuthForm.vue'
+import { EmailAuthMode } from '@/ym/emailAuth'
+import { registrationClosed } from '@/ym/registration'
 
 const auth = useAuth()
 
 const username = ref('')
 const password = ref('')
+
+const emailMode = ref<EmailAuthMode | null>(null)
 
 const users: Ref<UserSimplified[]> = ref([])
 const shownUsers = computed(() => users.value.filter(user => user.username !== 'guest'))
@@ -158,6 +179,29 @@ onMounted(async () => {
         & > * {
             cursor: pointer;
         }
+    }
+
+    .email-links {
+        display: flex;
+        justify-content: center;
+        gap: 1.25rem;
+        margin-top: 1.5rem;
+
+        button {
+            background: none;
+            color: var(--nx-accent-strong, #9d68f5);
+            font-size: 0.9rem;
+            text-decoration: underline;
+        }
+    }
+
+    .registration-closed {
+        width: min(22rem, 90%);
+        margin: 0.75rem auto 0;
+        color: var(--nx-text-dim, #8f8b9c);
+        font-size: 0.82rem;
+        line-height: 1.4;
+        text-align: center;
     }
 
     .helptext {

@@ -41,6 +41,8 @@ const YmHomePage = () => import('@/views/ym/HomePage.vue')
 const YmLibraryPage = () => import('@/views/ym/LibraryPage.vue')
 const YmDownloadsPage = () => import('@/views/ym/DownloadsPage.vue')
 const YmArtistPage = () => import('@/views/ym/ArtistPage.vue')
+const YmUsersPage = () => import('@/views/ym/UsersPage.vue')
+const YmAccountPage = () => import('@/views/ym/AccountPage.vue')
 
 const folder = {
     path: '/folder/:path',
@@ -295,6 +297,21 @@ const ymDownloads = {
     children: [{ path: '', component: YmDownloadsPage }],
 }
 
+// the page itself checks the admin role (the user loads after the first route)
+const ymUsers = {
+    path: '/admin/users',
+    name: 'YmUsers',
+    component: AppShell,
+    children: [{ path: '', component: YmUsersPage }],
+}
+
+const ymAccount = {
+    path: '/account',
+    name: 'YmAccount',
+    component: AppShell,
+    children: [{ path: '', component: YmAccountPage }],
+}
+
 const AlbumListView = {
     path: '/albums',
     name: 'AlbumListView',
@@ -373,6 +390,8 @@ const routes = [
     ymArtists,
     ymArtist,
     ymDownloads,
+    ymUsers,
+    ymAccount,
     AlbumListView,
     ArtistListView,
     Stats,
@@ -388,6 +407,8 @@ const Routes = {
     ymArtists: ymArtists.name,
     ymArtist: ymArtist.name,
     ymDownloads: ymDownloads.name,
+    ymUsers: ymUsers.name,
+    ymAccount: ymAccount.name,
     folder: folder.name,
     playlists: playlists.name,
     playlist: playlistView.name,

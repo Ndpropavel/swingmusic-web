@@ -29,6 +29,17 @@
                     <HeadphonesSvg />
                     <span>{{ nowPlayingLabel }}</span>
                 </button>
+                <router-link
+                    v-if="showAccount"
+                    class="ym-scan"
+                    :class="{ active: route.name === 'YmAccount' }"
+                    :to="{ name: 'YmAccount' }"
+                    data-test="account-link"
+                    @click="drawer = false"
+                >
+                    <AvatarSvg />
+                    <span>{{ $t('YMNav.Account') }}</span>
+                </router-link>
                 <button class="ym-scan" @click="openSettings()">
                     <SettingsSvg />
                     <span>{{ $t('YMNav.Settings') }}</span>
@@ -82,11 +93,14 @@ import CloudSvg from '@/assets/icons/cloud-upload.svg'
 import HeadphonesSvg from '@/assets/icons/headphones.svg'
 import ReloadSvg from '@/assets/icons/reload.svg'
 import SettingsSvg from '@/assets/icons/settings.svg'
+import AvatarSvg from '@/assets/icons/avatar.svg'
+import UsersSvg from '@/assets/icons/user-group.svg'
 
 import PlayerBar from '@/ym/PlayerBar.vue'
 import NowPlayingOverlay from '@/ym/NowPlayingOverlay.vue'
 import QueueDrawer from '@/ym/QueueDrawer.vue'
 import useDialog from '@/stores/modal'
+import useAuth from '@/stores/auth'
 import useSearch from '@/stores/search'
 import { NotifType, useToast } from '@/stores/notification'
 import axios from 'axios'
@@ -96,12 +110,16 @@ import { useT } from '@/i18n'
 const { t } = useT()
 const router = useRouter()
 const route = useRoute()
+const auth = useAuth()
 
 const drawer = ref(false)
 const npOpen = ref(false)
 const queueOpen = ref(false)
 const scanning = ref(false)
 const query = ref((route.query.q as string) || '')
+
+// the guest account has nothing to manage
+const showAccount = computed(() => !!auth.user.id && !(auth.user.roles ?? []).includes('guest'))
 
 const items = computed(() => [
     { key: 'home', label: t('YMNav.Home'), to: { name: 'Home' }, icon: HomeSvg },
@@ -111,6 +129,8 @@ const items = computed(() => [
     { key: 'artists', label: t('YMNav.Artists'), to: { name: 'YmArtists' }, icon: ArtistSvg },
     { key: 'playlists', label: t('YMNav.Playlists'), to: { name: 'PlaylistList' }, icon: PlaylistSvg },
     { key: 'downloads', label: t('YMNav.Downloads'), to: { name: 'YmDownloads' }, icon: CloudSvg },
+    // admins only: the item is not rendered for anybody else
+    ...(auth.is_admin ? [{ key: 'users', label: t('YMNav.Users'), to: { name: 'YmUsers' }, icon: UsersSvg }] : []),
 ])
 // "now playing" is not a page of its own: it expands the player into the
 // full-screen view with synced lyrics
@@ -261,6 +281,14 @@ async function scan() {
         color: #fff;
         background: rgba(255, 255, 255, 0.06);
     }
+
+    &.active {
+        color: var(--nx-accent);
+    }
+}
+
+a.ym-scan {
+    text-decoration: none;
 }
 
 .ym-main {

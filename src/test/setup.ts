@@ -27,10 +27,25 @@ if (typeof win.document === 'undefined') {
 
 if (typeof win.window === 'undefined') {
     win.window = {
-        location: { protocol: 'http:', href: 'http://localhost/' },
+        location: { protocol: 'http:', href: 'http://localhost/', origin: 'http://localhost' },
         addEventListener: vi.fn(),
         removeEventListener: vi.fn(),
         matchMedia: vi.fn(() => ({ matches: false, addEventListener: vi.fn() })),
+    }
+}
+
+if (typeof win.localStorage === 'undefined') {
+    // in-memory Storage: persisted Pinia stores read it at import time
+    const data = new Map<string, string>()
+    win.localStorage = {
+        getItem: (key: string) => data.get(key) ?? null,
+        setItem: (key: string, value: string) => void data.set(key, String(value)),
+        removeItem: (key: string) => void data.delete(key),
+        clear: () => data.clear(),
+        key: (i: number) => [...data.keys()][i] ?? null,
+        get length() {
+            return data.size
+        },
     }
 }
 

@@ -8,6 +8,8 @@ import {
     deleteUser,
     getLoggedInUser,
     loginUser,
+    loginWithEmail,
+    registerAccount,
     logoutUser,
     removeUserImage,
     updateUserImage,
@@ -15,6 +17,8 @@ import {
 } from '@/requests/auth'
 import { NotifType, useToast } from '@/stores/notification'
 import { useT } from '@/i18n'
+import { EmailAuthError, serverErrorKey } from '@/ym/emailAuth'
+import { clearRegistrationClosed, markRegistrationClosed } from '@/ym/registration'
 
 const { t } = useT()
 const MAX_IMAGE_BYTES = 5 * 1024 * 1024
@@ -67,6 +71,31 @@ export default defineStore('authStore', {
             } else {
                 this.showResMsgOrGenericError(res)
             }
+        },
+        /** Returns null on success, otherwise the error key for the form. */
+        async loginWithEmail(email: string, password: string): Promise<EmailAuthError | null> {
+            const res = await loginWithEmail(email, password)
+            if (res.status !== 200) return serverErrorKey(res)
+
+            this.showSuccess(res.data.msg)
+            useModal().hideModal()
+            window.location.reload()
+            return null
+        },
+        async register(email: string, password: string, username = ''): Promise<EmailAuthError | null> {
+            const res = await registerAccount(email, password, username)
+            if (res.status !== 201) {
+                const error = serverErrorKey(res)
+                // remembered so the login screen stops offering "Create account"
+                if (error === 'RegistrationClosed') markRegistrationClosed()
+                return error
+            }
+            clearRegistrationClosed()
+
+            this.showSuccess(t('EmailAuth.Registered'))
+            useModal().hideModal()
+            window.location.reload()
+            return null
         },
         async logout() {
             await logoutUser()

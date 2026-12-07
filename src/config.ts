@@ -212,6 +212,13 @@ export const paths = {
             get pair() {
                 return this.base + '/getpaircode'
             },
+            // e-mail accounts (server: api/account.py)
+            emailLogin: '/api/auth/login',
+            register: '/api/auth/register',
+        },
+        notify: {
+            send: '/api/notify',
+            status: '/api/notify/status',
         },
         backups: {
             base: '/backup',

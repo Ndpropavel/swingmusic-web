@@ -48,6 +48,35 @@
     "EnterUsername": "Enter username",
     "WelcomeBack": "Welcome back"
   },
+  "EmailAuth": {
+    "LoginTab": "Log in",
+    "RegisterTab": "Sign up",
+    "Email": "E-mail",
+    "EmailOrUsername": "E-mail or username",
+    "Username": "Username (optional)",
+    "Password": "Password",
+    "ConfirmPassword": "Repeat password",
+    "PasswordHint": "At least {min} characters.",
+    "CreateAccount": "Create account",
+    "UseEmail": "Log in with e-mail",
+    "BackToUsers": "Back to user list",
+    "Registered": "Account created",
+    "Errors": {
+      "EmailRequired": "Enter your e-mail",
+      "InvalidEmail": "This doesn't look like an e-mail address",
+      "PasswordRequired": "Enter your password",
+      "WeakPassword": "Password must be 8–256 characters",
+      "PasswordMismatch": "Passwords don't match",
+      "ReservedUsername": "This username is reserved",
+      "EmailTaken": "This e-mail is already registered",
+      "UsernameTaken": "This username is taken",
+      "RegistrationClosed": "Registration is closed on this server",
+      "InvalidCredentials": "Wrong e-mail or password",
+      "Throttled": "Too many attempts. Try again in a few minutes",
+      "Generic": "Something went wrong. Try again"
+    },
+    "RegistrationClosedNote": "Sign-up is closed on this server. Ask an administrator to create an account for you."
+  },
   "BottomBar": {
     "VolumeLabel": "Volume {percent} percent",
     "Favorite": "Favorite",
@@ -1102,7 +1131,9 @@
     "ScanFailed": "Could not start the scan",
     "Settings": "Settings",
     "Menu": "Menu",
-    "SearchPlaceholder": "Tracks, albums, artists"
+    "SearchPlaceholder": "Tracks, albums, artists",
+    "Users": "Users",
+    "Account": "Account"
   },
   "YMHome": {
     "Subtitle": "Your music, your mixes, your mood",
@@ -1180,5 +1211,80 @@
     "ExtrasFail": "Some tracks could not be fetched",
     "NeedLink": "Paste a link to a track, album or playlist",
     "Queue": "Queue"
+  },
+  "YMUsers": {
+    "Title": "Users",
+    "Subtitle": "Create accounts, change roles and passwords.",
+    "AdminsOnly": "Only administrators can manage users.",
+    "NewUser": "New user",
+    "Username": "Username",
+    "Password": "Password",
+    "ConfirmPassword": "Repeat password",
+    "NewPassword": "New password",
+    "Role": "Role",
+    "Create": "Create",
+    "Creating": "Creating...",
+    "AllUsers": "All users",
+    "Loading": "Loading...",
+    "Empty": "No users yet.",
+    "You": "you",
+    "NoEmail": "no e-mail",
+    "ChangePassword": "Password",
+    "Delete": "Delete",
+    "Cancel": "Cancel",
+    "Save": "Save",
+    "ConfirmDelete": "Delete {user}? Their favorites, playlists and history go too. This cannot be undone.",
+    "LastAdmin": "The only administrator cannot be demoted or deleted",
+    "Created": "User {user} created",
+    "RoleChanged": "{user} is now {role}",
+    "PasswordChanged": "Password for {user} changed",
+    "Roles": {
+      "user": "User",
+      "curator": "Curator",
+      "admin": "Admin"
+    },
+    "Errors": {
+      "UsernameRequired": "Enter a username",
+      "UsernameReserved": "The name \"guest\" is reserved",
+      "PasswordRequired": "Enter a password",
+      "PasswordMismatch": "Passwords don't match",
+      "WeakPassword": "Password must be {min}–256 characters"
+    },
+    "PasswordHint": "{min}+ characters",
+    "ConfirmSelfDemote": "You will lose administrator rights right away and will not be able to undo this yourself. Continue?"
+  },
+  "YMAccount": {
+    "Title": "Account",
+    "Email": {
+      "Title": "E-mail",
+      "None": "No e-mail linked to this account",
+      "ReadOnlyHint": "The e-mail is linked when an account is created through sign-up. This server has no way to change it yet."
+    },
+    "Notify": {
+      "Title": "Send a notification",
+      "To": "To",
+      "ToSelf": "Empty: to you ({email})",
+      "ToPlaceholder": "name{'@'}example.com, other{'@'}example.com",
+      "Subject": "Subject",
+      "Message": "Message",
+      "Send": "Send",
+      "Sending": "Sending...",
+      "Sent": "Sent to {to}",
+      "Status": {
+        "on": "SMTP ready",
+        "off": "SMTP not configured",
+        "unknown": "SMTP status unknown"
+      },
+      "Errors": {
+        "SubjectRequired": "Enter a subject",
+        "SubjectTooLong": "The subject is too long",
+        "MessageTooLong": "The message is too long",
+        "TooManyRecipients": "At most {max} recipients",
+        "InvalidRecipient": "Not an e-mail address: {email}",
+        "NotConfigured": "SMTP is not configured on this server: e-mail cannot be sent. Set SMTP_HOST (and SMTP_USER / SMTP_PASSWORD / SMTP_FROM) in the server environment.",
+        "SmtpError": "The mail server rejected the message. Check the SMTP settings and the server log.",
+        "Generic": "Could not send the notification"
+      }
+    }
   }
 }

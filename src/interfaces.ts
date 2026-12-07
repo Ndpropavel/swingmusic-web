@@ -665,8 +665,16 @@ export interface UserSimplified {
     image?: string | null
 }
 
+/** Free-form `user.extra` JSON column; the server stores the e-mail here. */
+export interface UserExtra {
+    email?: string
+    firstname?: string
+    [key: string]: unknown
+}
+
 export interface User extends UserSimplified {
     roles: string[]
+    extra?: UserExtra | null
 }
 
 // License

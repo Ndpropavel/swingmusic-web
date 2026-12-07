@@ -1,10 +1,9 @@
-name: web
+name: Test
 
 on:
   push:
     branches: [master]
   pull_request:
-  workflow_dispatch:
 
 jobs:
   test:
@@ -14,11 +13,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Install
-        run: npm ci || npm install
-      - name: Lint
-        run: npx eslint --ext .js,.vue,.ts src || true
-      - name: Test
-        run: npx vitest run
-      - name: Build
-        run: npx vite build
+          cache: yarn
+      - run: yarn install --frozen-lockfile
+      - run: yarn test

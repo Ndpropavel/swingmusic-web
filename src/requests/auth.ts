@@ -42,6 +42,22 @@ export async function loginUser(username: string, password: string) {
     return res
 }
 
+/** POST /api/auth/login -- `email` may also be a username. */
+export async function loginWithEmail(email: string, password: string) {
+    return await useAxios({
+        url: paths.api.auth.emailLogin,
+        props: { email: email.trim(), password },
+    })
+}
+
+/** POST /api/auth/register -- answers 201 with tokens and sets the cookie. */
+export async function registerAccount(email: string, password: string, username = '') {
+    return await useAxios({
+        url: paths.api.auth.register,
+        props: { email: email.trim(), password, username: username.trim() },
+    })
+}
+
 export async function logoutUser() {
     const res = await useAxios({
         url: paths.api.auth.logout,
